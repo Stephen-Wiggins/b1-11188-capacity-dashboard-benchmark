@@ -1,0 +1,7322 @@
+[
+  {
+    "id": "SHF-2001",
+    "plant": "Suzhou-Fab1",
+    "lineType": "CNC",
+    "plannedHours": 8,
+    "utilizationPct": 87.8,
+    "oeePct": 81.3,
+    "ageDays": 32,
+    "weekBucket": "W01",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 91.3
+      },
+      {
+        "hour": 1,
+        "utilPct": 90.8
+      },
+      {
+        "hour": 2,
+        "utilPct": 89.4
+      },
+      {
+        "hour": 3,
+        "utilPct": 87.5
+      },
+      {
+        "hour": 4,
+        "utilPct": 85.7
+      },
+      {
+        "hour": 5,
+        "utilPct": 84.6
+      },
+      {
+        "hour": 6,
+        "utilPct": 84.3
+      },
+      {
+        "hour": 7,
+        "utilPct": 85.1
+      },
+      {
+        "hour": 8,
+        "utilPct": 86.7
+      },
+      {
+        "hour": 9,
+        "utilPct": 88.6
+      },
+      {
+        "hour": 10,
+        "utilPct": 90.3
+      },
+      {
+        "hour": 11,
+        "utilPct": 91.2
+      }
+    ]
+  },
+  {
+    "id": "SHF-2002",
+    "plant": "Munich-Cell2",
+    "lineType": "CNC",
+    "plannedHours": 10,
+    "utilizationPct": 72.4,
+    "oeePct": 67.3,
+    "ageDays": 32,
+    "weekBucket": "W01",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 75.4
+      },
+      {
+        "hour": 1,
+        "utilPct": 74.0
+      },
+      {
+        "hour": 2,
+        "utilPct": 72.1
+      },
+      {
+        "hour": 3,
+        "utilPct": 70.3
+      },
+      {
+        "hour": 4,
+        "utilPct": 69.2
+      },
+      {
+        "hour": 5,
+        "utilPct": 68.9
+      },
+      {
+        "hour": 6,
+        "utilPct": 69.7
+      },
+      {
+        "hour": 7,
+        "utilPct": 71.3
+      },
+      {
+        "hour": 8,
+        "utilPct": 73.2
+      },
+      {
+        "hour": 9,
+        "utilPct": 74.9
+      },
+      {
+        "hour": 10,
+        "utilPct": 75.8
+      },
+      {
+        "hour": 11,
+        "utilPct": 75.7
+      }
+    ]
+  },
+  {
+    "id": "SHF-2003",
+    "plant": "Austin-Line3",
+    "lineType": "CNC",
+    "plannedHours": 12,
+    "utilizationPct": 82.5,
+    "oeePct": 78.8,
+    "ageDays": 33,
+    "weekBucket": "W01",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 84.1
+      },
+      {
+        "hour": 1,
+        "utilPct": 82.2
+      },
+      {
+        "hour": 2,
+        "utilPct": 80.4
+      },
+      {
+        "hour": 3,
+        "utilPct": 79.3
+      },
+      {
+        "hour": 4,
+        "utilPct": 79.0
+      },
+      {
+        "hour": 5,
+        "utilPct": 79.8
+      },
+      {
+        "hour": 6,
+        "utilPct": 81.4
+      },
+      {
+        "hour": 7,
+        "utilPct": 83.3
+      },
+      {
+        "hour": 8,
+        "utilPct": 85.0
+      },
+      {
+        "hour": 9,
+        "utilPct": 85.9
+      },
+      {
+        "hour": 10,
+        "utilPct": 85.8
+      },
+      {
+        "hour": 11,
+        "utilPct": 84.8
+      }
+    ]
+  },
+  {
+    "id": "SHF-2004",
+    "plant": "Osaka-Bay4",
+    "lineType": "CNC",
+    "plannedHours": 8,
+    "utilizationPct": 78.6,
+    "oeePct": 76.3,
+    "ageDays": 34,
+    "weekBucket": "W01",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 78.3
+      },
+      {
+        "hour": 1,
+        "utilPct": 76.5
+      },
+      {
+        "hour": 2,
+        "utilPct": 75.4
+      },
+      {
+        "hour": 3,
+        "utilPct": 75.1
+      },
+      {
+        "hour": 4,
+        "utilPct": 75.9
+      },
+      {
+        "hour": 5,
+        "utilPct": 77.5
+      },
+      {
+        "hour": 6,
+        "utilPct": 79.4
+      },
+      {
+        "hour": 7,
+        "utilPct": 81.1
+      },
+      {
+        "hour": 8,
+        "utilPct": 82.0
+      },
+      {
+        "hour": 9,
+        "utilPct": 81.9
+      },
+      {
+        "hour": 10,
+        "utilPct": 80.9
+      },
+      {
+        "hour": 11,
+        "utilPct": 79.1
+      }
+    ]
+  },
+  {
+    "id": "SHF-2005",
+    "plant": "Monterrey-Bay5",
+    "lineType": "CNC",
+    "plannedHours": 10,
+    "utilizationPct": 87.8,
+    "oeePct": 81.3,
+    "ageDays": 34,
+    "weekBucket": "W01",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 85.7
+      },
+      {
+        "hour": 1,
+        "utilPct": 84.6
+      },
+      {
+        "hour": 2,
+        "utilPct": 84.3
+      },
+      {
+        "hour": 3,
+        "utilPct": 85.1
+      },
+      {
+        "hour": 4,
+        "utilPct": 86.7
+      },
+      {
+        "hour": 5,
+        "utilPct": 88.6
+      },
+      {
+        "hour": 6,
+        "utilPct": 90.3
+      },
+      {
+        "hour": 7,
+        "utilPct": 91.2
+      },
+      {
+        "hour": 8,
+        "utilPct": 91.1
+      },
+      {
+        "hour": 9,
+        "utilPct": 90.1
+      },
+      {
+        "hour": 10,
+        "utilPct": 88.3
+      },
+      {
+        "hour": 11,
+        "utilPct": 86.4
+      }
+    ]
+  },
+  {
+    "id": "SHF-2006",
+    "plant": "Suzhou-Fab1",
+    "lineType": "SMT",
+    "plannedHours": 12,
+    "utilizationPct": 72.4,
+    "oeePct": 67.3,
+    "ageDays": 35,
+    "weekBucket": "W01",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 69.2
+      },
+      {
+        "hour": 1,
+        "utilPct": 68.9
+      },
+      {
+        "hour": 2,
+        "utilPct": 69.7
+      },
+      {
+        "hour": 3,
+        "utilPct": 71.3
+      },
+      {
+        "hour": 4,
+        "utilPct": 73.2
+      },
+      {
+        "hour": 5,
+        "utilPct": 74.9
+      },
+      {
+        "hour": 6,
+        "utilPct": 75.8
+      },
+      {
+        "hour": 7,
+        "utilPct": 75.7
+      },
+      {
+        "hour": 8,
+        "utilPct": 74.7
+      },
+      {
+        "hour": 9,
+        "utilPct": 72.9
+      },
+      {
+        "hour": 10,
+        "utilPct": 71.0
+      },
+      {
+        "hour": 11,
+        "utilPct": 69.6
+      }
+    ]
+  },
+  {
+    "id": "SHF-2007",
+    "plant": "Munich-Cell2",
+    "lineType": "SMT",
+    "plannedHours": 8,
+    "utilizationPct": 92.4,
+    "oeePct": 88.7,
+    "ageDays": 36,
+    "weekBucket": "W01",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 88.9
+      },
+      {
+        "hour": 1,
+        "utilPct": 89.7
+      },
+      {
+        "hour": 2,
+        "utilPct": 91.3
+      },
+      {
+        "hour": 3,
+        "utilPct": 93.2
+      },
+      {
+        "hour": 4,
+        "utilPct": 94.9
+      },
+      {
+        "hour": 5,
+        "utilPct": 95.8
+      },
+      {
+        "hour": 6,
+        "utilPct": 95.7
+      },
+      {
+        "hour": 7,
+        "utilPct": 94.7
+      },
+      {
+        "hour": 8,
+        "utilPct": 92.9
+      },
+      {
+        "hour": 9,
+        "utilPct": 91.0
+      },
+      {
+        "hour": 10,
+        "utilPct": 89.6
+      },
+      {
+        "hour": 11,
+        "utilPct": 88.9
+      }
+    ]
+  },
+  {
+    "id": "SHF-2008",
+    "plant": "Austin-Line3",
+    "lineType": "SMT",
+    "plannedHours": 10,
+    "utilizationPct": 78.6,
+    "oeePct": 76.3,
+    "ageDays": 36,
+    "weekBucket": "W01",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 75.9
+      },
+      {
+        "hour": 1,
+        "utilPct": 77.5
+      },
+      {
+        "hour": 2,
+        "utilPct": 79.4
+      },
+      {
+        "hour": 3,
+        "utilPct": 81.1
+      },
+      {
+        "hour": 4,
+        "utilPct": 82.0
+      },
+      {
+        "hour": 5,
+        "utilPct": 81.9
+      },
+      {
+        "hour": 6,
+        "utilPct": 80.9
+      },
+      {
+        "hour": 7,
+        "utilPct": 79.1
+      },
+      {
+        "hour": 8,
+        "utilPct": 77.2
+      },
+      {
+        "hour": 9,
+        "utilPct": 75.8
+      },
+      {
+        "hour": 10,
+        "utilPct": 75.1
+      },
+      {
+        "hour": 11,
+        "utilPct": 75.5
+      }
+    ]
+  },
+  {
+    "id": "SHF-2009",
+    "plant": "Osaka-Bay4",
+    "lineType": "SMT",
+    "plannedHours": 12,
+    "utilizationPct": 87.8,
+    "oeePct": 81.3,
+    "ageDays": 37,
+    "weekBucket": "W01",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 86.7
+      },
+      {
+        "hour": 1,
+        "utilPct": 88.6
+      },
+      {
+        "hour": 2,
+        "utilPct": 90.3
+      },
+      {
+        "hour": 3,
+        "utilPct": 91.2
+      },
+      {
+        "hour": 4,
+        "utilPct": 91.1
+      },
+      {
+        "hour": 5,
+        "utilPct": 90.1
+      },
+      {
+        "hour": 6,
+        "utilPct": 88.3
+      },
+      {
+        "hour": 7,
+        "utilPct": 86.4
+      },
+      {
+        "hour": 8,
+        "utilPct": 85.0
+      },
+      {
+        "hour": 9,
+        "utilPct": 84.3
+      },
+      {
+        "hour": 10,
+        "utilPct": 84.7
+      },
+      {
+        "hour": 11,
+        "utilPct": 86.0
+      }
+    ]
+  },
+  {
+    "id": "SHF-2010",
+    "plant": "Monterrey-Bay5",
+    "lineType": "SMT",
+    "plannedHours": 8,
+    "utilizationPct": 82.5,
+    "oeePct": 77.4,
+    "ageDays": 38,
+    "weekBucket": "W01",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 83.3
+      },
+      {
+        "hour": 1,
+        "utilPct": 85.0
+      },
+      {
+        "hour": 2,
+        "utilPct": 85.9
+      },
+      {
+        "hour": 3,
+        "utilPct": 85.8
+      },
+      {
+        "hour": 4,
+        "utilPct": 84.8
+      },
+      {
+        "hour": 5,
+        "utilPct": 83.0
+      },
+      {
+        "hour": 6,
+        "utilPct": 81.1
+      },
+      {
+        "hour": 7,
+        "utilPct": 79.7
+      },
+      {
+        "hour": 8,
+        "utilPct": 79.0
+      },
+      {
+        "hour": 9,
+        "utilPct": 79.4
+      },
+      {
+        "hour": 10,
+        "utilPct": 80.7
+      },
+      {
+        "hour": 11,
+        "utilPct": 82.5
+      }
+    ]
+  },
+  {
+    "id": "SHF-2011",
+    "plant": "Suzhou-Fab1",
+    "lineType": "Assembly",
+    "plannedHours": 10,
+    "utilizationPct": 82.5,
+    "oeePct": 78.8,
+    "ageDays": 39,
+    "weekBucket": "W02",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 85.0
+      },
+      {
+        "hour": 1,
+        "utilPct": 85.9
+      },
+      {
+        "hour": 2,
+        "utilPct": 85.8
+      },
+      {
+        "hour": 3,
+        "utilPct": 84.8
+      },
+      {
+        "hour": 4,
+        "utilPct": 83.0
+      },
+      {
+        "hour": 5,
+        "utilPct": 81.1
+      },
+      {
+        "hour": 6,
+        "utilPct": 79.7
+      },
+      {
+        "hour": 7,
+        "utilPct": 79.0
+      },
+      {
+        "hour": 8,
+        "utilPct": 79.4
+      },
+      {
+        "hour": 9,
+        "utilPct": 80.7
+      },
+      {
+        "hour": 10,
+        "utilPct": 82.5
+      },
+      {
+        "hour": 11,
+        "utilPct": 84.3
+      }
+    ]
+  },
+  {
+    "id": "SHF-2012",
+    "plant": "Munich-Cell2",
+    "lineType": "Assembly",
+    "plannedHours": 12,
+    "utilizationPct": 92.4,
+    "oeePct": 90.1,
+    "ageDays": 39,
+    "weekBucket": "W02",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 95.8
+      },
+      {
+        "hour": 1,
+        "utilPct": 95.7
+      },
+      {
+        "hour": 2,
+        "utilPct": 94.7
+      },
+      {
+        "hour": 3,
+        "utilPct": 92.9
+      },
+      {
+        "hour": 4,
+        "utilPct": 91.0
+      },
+      {
+        "hour": 5,
+        "utilPct": 89.6
+      },
+      {
+        "hour": 6,
+        "utilPct": 88.9
+      },
+      {
+        "hour": 7,
+        "utilPct": 89.3
+      },
+      {
+        "hour": 8,
+        "utilPct": 90.6
+      },
+      {
+        "hour": 9,
+        "utilPct": 92.4
+      },
+      {
+        "hour": 10,
+        "utilPct": 94.2
+      },
+      {
+        "hour": 11,
+        "utilPct": 95.5
+      }
+    ]
+  },
+  {
+    "id": "SHF-2013",
+    "plant": "Austin-Line3",
+    "lineType": "Assembly",
+    "plannedHours": 8,
+    "utilizationPct": 87.8,
+    "oeePct": 81.3,
+    "ageDays": 40,
+    "weekBucket": "W02",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 91.1
+      },
+      {
+        "hour": 1,
+        "utilPct": 90.1
+      },
+      {
+        "hour": 2,
+        "utilPct": 88.3
+      },
+      {
+        "hour": 3,
+        "utilPct": 86.4
+      },
+      {
+        "hour": 4,
+        "utilPct": 85.0
+      },
+      {
+        "hour": 5,
+        "utilPct": 84.3
+      },
+      {
+        "hour": 6,
+        "utilPct": 84.7
+      },
+      {
+        "hour": 7,
+        "utilPct": 86.0
+      },
+      {
+        "hour": 8,
+        "utilPct": 87.8
+      },
+      {
+        "hour": 9,
+        "utilPct": 89.6
+      },
+      {
+        "hour": 10,
+        "utilPct": 90.9
+      },
+      {
+        "hour": 11,
+        "utilPct": 91.3
+      }
+    ]
+  },
+  {
+    "id": "SHF-2014",
+    "plant": "Osaka-Bay4",
+    "lineType": "Assembly",
+    "plannedHours": 10,
+    "utilizationPct": 72.4,
+    "oeePct": 67.3,
+    "ageDays": 41,
+    "weekBucket": "W02",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 74.7
+      },
+      {
+        "hour": 1,
+        "utilPct": 72.9
+      },
+      {
+        "hour": 2,
+        "utilPct": 71.0
+      },
+      {
+        "hour": 3,
+        "utilPct": 69.6
+      },
+      {
+        "hour": 4,
+        "utilPct": 68.9
+      },
+      {
+        "hour": 5,
+        "utilPct": 69.3
+      },
+      {
+        "hour": 6,
+        "utilPct": 70.6
+      },
+      {
+        "hour": 7,
+        "utilPct": 72.4
+      },
+      {
+        "hour": 8,
+        "utilPct": 74.2
+      },
+      {
+        "hour": 9,
+        "utilPct": 75.5
+      },
+      {
+        "hour": 10,
+        "utilPct": 75.9
+      },
+      {
+        "hour": 11,
+        "utilPct": 75.2
+      }
+    ]
+  },
+  {
+    "id": "SHF-2015",
+    "plant": "Monterrey-Bay5",
+    "lineType": "Assembly",
+    "plannedHours": 12,
+    "utilizationPct": 82.5,
+    "oeePct": 78.8,
+    "ageDays": 41,
+    "weekBucket": "W02",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 83.0
+      },
+      {
+        "hour": 1,
+        "utilPct": 81.1
+      },
+      {
+        "hour": 2,
+        "utilPct": 79.7
+      },
+      {
+        "hour": 3,
+        "utilPct": 79.0
+      },
+      {
+        "hour": 4,
+        "utilPct": 79.4
+      },
+      {
+        "hour": 5,
+        "utilPct": 80.7
+      },
+      {
+        "hour": 6,
+        "utilPct": 82.5
+      },
+      {
+        "hour": 7,
+        "utilPct": 84.3
+      },
+      {
+        "hour": 8,
+        "utilPct": 85.6
+      },
+      {
+        "hour": 9,
+        "utilPct": 86.0
+      },
+      {
+        "hour": 10,
+        "utilPct": 85.3
+      },
+      {
+        "hour": 11,
+        "utilPct": 83.8
+      }
+    ]
+  },
+  {
+    "id": "SHF-2016",
+    "plant": "Suzhou-Fab1",
+    "lineType": "CNC",
+    "plannedHours": 8,
+    "utilizationPct": 78.6,
+    "oeePct": 76.3,
+    "ageDays": 42,
+    "weekBucket": "W02",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 77.2
+      },
+      {
+        "hour": 1,
+        "utilPct": 75.8
+      },
+      {
+        "hour": 2,
+        "utilPct": 75.1
+      },
+      {
+        "hour": 3,
+        "utilPct": 75.5
+      },
+      {
+        "hour": 4,
+        "utilPct": 76.8
+      },
+      {
+        "hour": 5,
+        "utilPct": 78.6
+      },
+      {
+        "hour": 6,
+        "utilPct": 80.4
+      },
+      {
+        "hour": 7,
+        "utilPct": 81.7
+      },
+      {
+        "hour": 8,
+        "utilPct": 82.1
+      },
+      {
+        "hour": 9,
+        "utilPct": 81.4
+      },
+      {
+        "hour": 10,
+        "utilPct": 79.9
+      },
+      {
+        "hour": 11,
+        "utilPct": 78.0
+      }
+    ]
+  },
+  {
+    "id": "SHF-2017",
+    "plant": "Munich-Cell2",
+    "lineType": "CNC",
+    "plannedHours": 10,
+    "utilizationPct": 87.8,
+    "oeePct": 81.3,
+    "ageDays": 43,
+    "weekBucket": "W02",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 85.0
+      },
+      {
+        "hour": 1,
+        "utilPct": 84.3
+      },
+      {
+        "hour": 2,
+        "utilPct": 84.7
+      },
+      {
+        "hour": 3,
+        "utilPct": 86.0
+      },
+      {
+        "hour": 4,
+        "utilPct": 87.8
+      },
+      {
+        "hour": 5,
+        "utilPct": 89.6
+      },
+      {
+        "hour": 6,
+        "utilPct": 90.9
+      },
+      {
+        "hour": 7,
+        "utilPct": 91.3
+      },
+      {
+        "hour": 8,
+        "utilPct": 90.6
+      },
+      {
+        "hour": 9,
+        "utilPct": 89.1
+      },
+      {
+        "hour": 10,
+        "utilPct": 87.2
+      },
+      {
+        "hour": 11,
+        "utilPct": 85.5
+      }
+    ]
+  },
+  {
+    "id": "SHF-2018",
+    "plant": "Austin-Line3",
+    "lineType": "CNC",
+    "plannedHours": 12,
+    "utilizationPct": 72.4,
+    "oeePct": 67.3,
+    "ageDays": 44,
+    "weekBucket": "W02",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 68.9
+      },
+      {
+        "hour": 1,
+        "utilPct": 69.3
+      },
+      {
+        "hour": 2,
+        "utilPct": 70.6
+      },
+      {
+        "hour": 3,
+        "utilPct": 72.4
+      },
+      {
+        "hour": 4,
+        "utilPct": 74.2
+      },
+      {
+        "hour": 5,
+        "utilPct": 75.5
+      },
+      {
+        "hour": 6,
+        "utilPct": 75.9
+      },
+      {
+        "hour": 7,
+        "utilPct": 75.2
+      },
+      {
+        "hour": 8,
+        "utilPct": 73.7
+      },
+      {
+        "hour": 9,
+        "utilPct": 71.8
+      },
+      {
+        "hour": 10,
+        "utilPct": 70.1
+      },
+      {
+        "hour": 11,
+        "utilPct": 69.1
+      }
+    ]
+  },
+  {
+    "id": "SHF-2019",
+    "plant": "Osaka-Bay4",
+    "lineType": "CNC",
+    "plannedHours": 8,
+    "utilizationPct": 92.4,
+    "oeePct": 88.7,
+    "ageDays": 44,
+    "weekBucket": "W02",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 89.3
+      },
+      {
+        "hour": 1,
+        "utilPct": 90.6
+      },
+      {
+        "hour": 2,
+        "utilPct": 92.4
+      },
+      {
+        "hour": 3,
+        "utilPct": 94.2
+      },
+      {
+        "hour": 4,
+        "utilPct": 95.5
+      },
+      {
+        "hour": 5,
+        "utilPct": 95.9
+      },
+      {
+        "hour": 6,
+        "utilPct": 95.2
+      },
+      {
+        "hour": 7,
+        "utilPct": 93.7
+      },
+      {
+        "hour": 8,
+        "utilPct": 91.8
+      },
+      {
+        "hour": 9,
+        "utilPct": 90.1
+      },
+      {
+        "hour": 10,
+        "utilPct": 89.1
+      },
+      {
+        "hour": 11,
+        "utilPct": 89.0
+      }
+    ]
+  },
+  {
+    "id": "SHF-2020",
+    "plant": "Monterrey-Bay5",
+    "lineType": "CNC",
+    "plannedHours": 10,
+    "utilizationPct": 78.6,
+    "oeePct": 76.3,
+    "ageDays": 45,
+    "weekBucket": "W02",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 76.8
+      },
+      {
+        "hour": 1,
+        "utilPct": 78.6
+      },
+      {
+        "hour": 2,
+        "utilPct": 80.4
+      },
+      {
+        "hour": 3,
+        "utilPct": 81.7
+      },
+      {
+        "hour": 4,
+        "utilPct": 82.1
+      },
+      {
+        "hour": 5,
+        "utilPct": 81.4
+      },
+      {
+        "hour": 6,
+        "utilPct": 79.9
+      },
+      {
+        "hour": 7,
+        "utilPct": 78.0
+      },
+      {
+        "hour": 8,
+        "utilPct": 76.3
+      },
+      {
+        "hour": 9,
+        "utilPct": 75.3
+      },
+      {
+        "hour": 10,
+        "utilPct": 75.2
+      },
+      {
+        "hour": 11,
+        "utilPct": 76.1
+      }
+    ]
+  },
+  {
+    "id": "SHF-2021",
+    "plant": "Suzhou-Fab1",
+    "lineType": "SMT",
+    "plannedHours": 12,
+    "utilizationPct": 78.6,
+    "oeePct": 72.1,
+    "ageDays": 46,
+    "weekBucket": "W03",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 78.6
+      },
+      {
+        "hour": 1,
+        "utilPct": 80.4
+      },
+      {
+        "hour": 2,
+        "utilPct": 81.7
+      },
+      {
+        "hour": 3,
+        "utilPct": 82.1
+      },
+      {
+        "hour": 4,
+        "utilPct": 81.4
+      },
+      {
+        "hour": 5,
+        "utilPct": 79.9
+      },
+      {
+        "hour": 6,
+        "utilPct": 78.0
+      },
+      {
+        "hour": 7,
+        "utilPct": 76.3
+      },
+      {
+        "hour": 8,
+        "utilPct": 75.3
+      },
+      {
+        "hour": 9,
+        "utilPct": 75.2
+      },
+      {
+        "hour": 10,
+        "utilPct": 76.1
+      },
+      {
+        "hour": 11,
+        "utilPct": 77.8
+      }
+    ]
+  },
+  {
+    "id": "SHF-2022",
+    "plant": "Munich-Cell2",
+    "lineType": "SMT",
+    "plannedHours": 8,
+    "utilizationPct": 72.4,
+    "oeePct": 67.3,
+    "ageDays": 46,
+    "weekBucket": "W03",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 74.2
+      },
+      {
+        "hour": 1,
+        "utilPct": 75.5
+      },
+      {
+        "hour": 2,
+        "utilPct": 75.9
+      },
+      {
+        "hour": 3,
+        "utilPct": 75.2
+      },
+      {
+        "hour": 4,
+        "utilPct": 73.7
+      },
+      {
+        "hour": 5,
+        "utilPct": 71.8
+      },
+      {
+        "hour": 6,
+        "utilPct": 70.1
+      },
+      {
+        "hour": 7,
+        "utilPct": 69.1
+      },
+      {
+        "hour": 8,
+        "utilPct": 69.0
+      },
+      {
+        "hour": 9,
+        "utilPct": 69.9
+      },
+      {
+        "hour": 10,
+        "utilPct": 71.6
+      },
+      {
+        "hour": 11,
+        "utilPct": 73.5
+      }
+    ]
+  },
+  {
+    "id": "SHF-2023",
+    "plant": "Austin-Line3",
+    "lineType": "SMT",
+    "plannedHours": 10,
+    "utilizationPct": 82.5,
+    "oeePct": 78.8,
+    "ageDays": 47,
+    "weekBucket": "W03",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 85.6
+      },
+      {
+        "hour": 1,
+        "utilPct": 86.0
+      },
+      {
+        "hour": 2,
+        "utilPct": 85.3
+      },
+      {
+        "hour": 3,
+        "utilPct": 83.8
+      },
+      {
+        "hour": 4,
+        "utilPct": 81.9
+      },
+      {
+        "hour": 5,
+        "utilPct": 80.2
+      },
+      {
+        "hour": 6,
+        "utilPct": 79.2
+      },
+      {
+        "hour": 7,
+        "utilPct": 79.1
+      },
+      {
+        "hour": 8,
+        "utilPct": 80.0
+      },
+      {
+        "hour": 9,
+        "utilPct": 81.7
+      },
+      {
+        "hour": 10,
+        "utilPct": 83.6
+      },
+      {
+        "hour": 11,
+        "utilPct": 85.2
+      }
+    ]
+  },
+  {
+    "id": "SHF-2024",
+    "plant": "Osaka-Bay4",
+    "lineType": "SMT",
+    "plannedHours": 12,
+    "utilizationPct": 92.4,
+    "oeePct": 90.1,
+    "ageDays": 48,
+    "weekBucket": "W03",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 95.9
+      },
+      {
+        "hour": 1,
+        "utilPct": 95.2
+      },
+      {
+        "hour": 2,
+        "utilPct": 93.7
+      },
+      {
+        "hour": 3,
+        "utilPct": 91.8
+      },
+      {
+        "hour": 4,
+        "utilPct": 90.1
+      },
+      {
+        "hour": 5,
+        "utilPct": 89.1
+      },
+      {
+        "hour": 6,
+        "utilPct": 89.0
+      },
+      {
+        "hour": 7,
+        "utilPct": 89.9
+      },
+      {
+        "hour": 8,
+        "utilPct": 91.6
+      },
+      {
+        "hour": 9,
+        "utilPct": 93.5
+      },
+      {
+        "hour": 10,
+        "utilPct": 95.1
+      },
+      {
+        "hour": 11,
+        "utilPct": 95.9
+      }
+    ]
+  },
+  {
+    "id": "SHF-2025",
+    "plant": "Monterrey-Bay5",
+    "lineType": "SMT",
+    "plannedHours": 8,
+    "utilizationPct": 87.8,
+    "oeePct": 81.3,
+    "ageDays": 49,
+    "weekBucket": "W03",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 90.6
+      },
+      {
+        "hour": 1,
+        "utilPct": 89.1
+      },
+      {
+        "hour": 2,
+        "utilPct": 87.2
+      },
+      {
+        "hour": 3,
+        "utilPct": 85.5
+      },
+      {
+        "hour": 4,
+        "utilPct": 84.5
+      },
+      {
+        "hour": 5,
+        "utilPct": 84.4
+      },
+      {
+        "hour": 6,
+        "utilPct": 85.3
+      },
+      {
+        "hour": 7,
+        "utilPct": 87.0
+      },
+      {
+        "hour": 8,
+        "utilPct": 88.9
+      },
+      {
+        "hour": 9,
+        "utilPct": 90.5
+      },
+      {
+        "hour": 10,
+        "utilPct": 91.3
+      },
+      {
+        "hour": 11,
+        "utilPct": 91.0
+      }
+    ]
+  },
+  {
+    "id": "SHF-2026",
+    "plant": "Suzhou-Fab1",
+    "lineType": "Assembly",
+    "plannedHours": 10,
+    "utilizationPct": 72.4,
+    "oeePct": 67.3,
+    "ageDays": 49,
+    "weekBucket": "W03",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 73.7
+      },
+      {
+        "hour": 1,
+        "utilPct": 71.8
+      },
+      {
+        "hour": 2,
+        "utilPct": 70.1
+      },
+      {
+        "hour": 3,
+        "utilPct": 69.1
+      },
+      {
+        "hour": 4,
+        "utilPct": 69.0
+      },
+      {
+        "hour": 5,
+        "utilPct": 69.9
+      },
+      {
+        "hour": 6,
+        "utilPct": 71.6
+      },
+      {
+        "hour": 7,
+        "utilPct": 73.5
+      },
+      {
+        "hour": 8,
+        "utilPct": 75.1
+      },
+      {
+        "hour": 9,
+        "utilPct": 75.9
+      },
+      {
+        "hour": 10,
+        "utilPct": 75.6
+      },
+      {
+        "hour": 11,
+        "utilPct": 74.4
+      }
+    ]
+  },
+  {
+    "id": "SHF-2027",
+    "plant": "Munich-Cell2",
+    "lineType": "Assembly",
+    "plannedHours": 12,
+    "utilizationPct": 82.5,
+    "oeePct": 78.8,
+    "ageDays": 50,
+    "weekBucket": "W03",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 81.9
+      },
+      {
+        "hour": 1,
+        "utilPct": 80.2
+      },
+      {
+        "hour": 2,
+        "utilPct": 79.2
+      },
+      {
+        "hour": 3,
+        "utilPct": 79.1
+      },
+      {
+        "hour": 4,
+        "utilPct": 80.0
+      },
+      {
+        "hour": 5,
+        "utilPct": 81.7
+      },
+      {
+        "hour": 6,
+        "utilPct": 83.6
+      },
+      {
+        "hour": 7,
+        "utilPct": 85.2
+      },
+      {
+        "hour": 8,
+        "utilPct": 86.0
+      },
+      {
+        "hour": 9,
+        "utilPct": 85.7
+      },
+      {
+        "hour": 10,
+        "utilPct": 84.5
+      },
+      {
+        "hour": 11,
+        "utilPct": 82.7
+      }
+    ]
+  },
+  {
+    "id": "SHF-2028",
+    "plant": "Austin-Line3",
+    "lineType": "Assembly",
+    "plannedHours": 8,
+    "utilizationPct": 78.6,
+    "oeePct": 76.3,
+    "ageDays": 51,
+    "weekBucket": "W03",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 76.3
+      },
+      {
+        "hour": 1,
+        "utilPct": 75.3
+      },
+      {
+        "hour": 2,
+        "utilPct": 75.2
+      },
+      {
+        "hour": 3,
+        "utilPct": 76.1
+      },
+      {
+        "hour": 4,
+        "utilPct": 77.8
+      },
+      {
+        "hour": 5,
+        "utilPct": 79.7
+      },
+      {
+        "hour": 6,
+        "utilPct": 81.3
+      },
+      {
+        "hour": 7,
+        "utilPct": 82.1
+      },
+      {
+        "hour": 8,
+        "utilPct": 81.8
+      },
+      {
+        "hour": 9,
+        "utilPct": 80.6
+      },
+      {
+        "hour": 10,
+        "utilPct": 78.8
+      },
+      {
+        "hour": 11,
+        "utilPct": 77.0
+      }
+    ]
+  },
+  {
+    "id": "SHF-2029",
+    "plant": "Osaka-Bay4",
+    "lineType": "Assembly",
+    "plannedHours": 10,
+    "utilizationPct": 87.8,
+    "oeePct": 81.3,
+    "ageDays": 51,
+    "weekBucket": "W03",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 84.5
+      },
+      {
+        "hour": 1,
+        "utilPct": 84.4
+      },
+      {
+        "hour": 2,
+        "utilPct": 85.3
+      },
+      {
+        "hour": 3,
+        "utilPct": 87.0
+      },
+      {
+        "hour": 4,
+        "utilPct": 88.9
+      },
+      {
+        "hour": 5,
+        "utilPct": 90.5
+      },
+      {
+        "hour": 6,
+        "utilPct": 91.3
+      },
+      {
+        "hour": 7,
+        "utilPct": 91.0
+      },
+      {
+        "hour": 8,
+        "utilPct": 89.8
+      },
+      {
+        "hour": 9,
+        "utilPct": 88.0
+      },
+      {
+        "hour": 10,
+        "utilPct": 86.2
+      },
+      {
+        "hour": 11,
+        "utilPct": 84.8
+      }
+    ]
+  },
+  {
+    "id": "SHF-2030",
+    "plant": "Monterrey-Bay5",
+    "lineType": "Assembly",
+    "plannedHours": 12,
+    "utilizationPct": 72.4,
+    "oeePct": 67.3,
+    "ageDays": 52,
+    "weekBucket": "W03",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 69.0
+      },
+      {
+        "hour": 1,
+        "utilPct": 69.9
+      },
+      {
+        "hour": 2,
+        "utilPct": 71.6
+      },
+      {
+        "hour": 3,
+        "utilPct": 73.5
+      },
+      {
+        "hour": 4,
+        "utilPct": 75.1
+      },
+      {
+        "hour": 5,
+        "utilPct": 75.9
+      },
+      {
+        "hour": 6,
+        "utilPct": 75.6
+      },
+      {
+        "hour": 7,
+        "utilPct": 74.4
+      },
+      {
+        "hour": 8,
+        "utilPct": 72.6
+      },
+      {
+        "hour": 9,
+        "utilPct": 70.8
+      },
+      {
+        "hour": 10,
+        "utilPct": 69.4
+      },
+      {
+        "hour": 11,
+        "utilPct": 68.9
+      }
+    ]
+  },
+  {
+    "id": "SHF-2031",
+    "plant": "Suzhou-Fab1",
+    "lineType": "CNC",
+    "plannedHours": 8,
+    "utilizationPct": 82.5,
+    "oeePct": 78.8,
+    "ageDays": 53,
+    "weekBucket": "W04",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 80.0
+      },
+      {
+        "hour": 1,
+        "utilPct": 81.7
+      },
+      {
+        "hour": 2,
+        "utilPct": 83.6
+      },
+      {
+        "hour": 3,
+        "utilPct": 85.2
+      },
+      {
+        "hour": 4,
+        "utilPct": 86.0
+      },
+      {
+        "hour": 5,
+        "utilPct": 85.7
+      },
+      {
+        "hour": 6,
+        "utilPct": 84.5
+      },
+      {
+        "hour": 7,
+        "utilPct": 82.7
+      },
+      {
+        "hour": 8,
+        "utilPct": 80.9
+      },
+      {
+        "hour": 9,
+        "utilPct": 79.5
+      },
+      {
+        "hour": 10,
+        "utilPct": 79.0
+      },
+      {
+        "hour": 11,
+        "utilPct": 79.5
+      }
+    ]
+  },
+  {
+    "id": "SHF-2032",
+    "plant": "Munich-Cell2",
+    "lineType": "CNC",
+    "plannedHours": 10,
+    "utilizationPct": 92.4,
+    "oeePct": 90.1,
+    "ageDays": 53,
+    "weekBucket": "W04",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 91.6
+      },
+      {
+        "hour": 1,
+        "utilPct": 93.5
+      },
+      {
+        "hour": 2,
+        "utilPct": 95.1
+      },
+      {
+        "hour": 3,
+        "utilPct": 95.9
+      },
+      {
+        "hour": 4,
+        "utilPct": 95.6
+      },
+      {
+        "hour": 5,
+        "utilPct": 94.4
+      },
+      {
+        "hour": 6,
+        "utilPct": 92.6
+      },
+      {
+        "hour": 7,
+        "utilPct": 90.8
+      },
+      {
+        "hour": 8,
+        "utilPct": 89.4
+      },
+      {
+        "hour": 9,
+        "utilPct": 88.9
+      },
+      {
+        "hour": 10,
+        "utilPct": 89.4
+      },
+      {
+        "hour": 11,
+        "utilPct": 90.8
+      }
+    ]
+  },
+  {
+    "id": "SHF-2033",
+    "plant": "Austin-Line3",
+    "lineType": "CNC",
+    "plannedHours": 12,
+    "utilizationPct": 78.6,
+    "oeePct": 72.1,
+    "ageDays": 54,
+    "weekBucket": "W04",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 79.7
+      },
+      {
+        "hour": 1,
+        "utilPct": 81.3
+      },
+      {
+        "hour": 2,
+        "utilPct": 82.1
+      },
+      {
+        "hour": 3,
+        "utilPct": 81.8
+      },
+      {
+        "hour": 4,
+        "utilPct": 80.6
+      },
+      {
+        "hour": 5,
+        "utilPct": 78.8
+      },
+      {
+        "hour": 6,
+        "utilPct": 77.0
+      },
+      {
+        "hour": 7,
+        "utilPct": 75.6
+      },
+      {
+        "hour": 8,
+        "utilPct": 75.1
+      },
+      {
+        "hour": 9,
+        "utilPct": 75.6
+      },
+      {
+        "hour": 10,
+        "utilPct": 77.0
+      },
+      {
+        "hour": 11,
+        "utilPct": 78.9
+      }
+    ]
+  },
+  {
+    "id": "SHF-2034",
+    "plant": "Osaka-Bay4",
+    "lineType": "CNC",
+    "plannedHours": 8,
+    "utilizationPct": 72.4,
+    "oeePct": 67.3,
+    "ageDays": 55,
+    "weekBucket": "W04",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 75.1
+      },
+      {
+        "hour": 1,
+        "utilPct": 75.9
+      },
+      {
+        "hour": 2,
+        "utilPct": 75.6
+      },
+      {
+        "hour": 3,
+        "utilPct": 74.4
+      },
+      {
+        "hour": 4,
+        "utilPct": 72.6
+      },
+      {
+        "hour": 5,
+        "utilPct": 70.8
+      },
+      {
+        "hour": 6,
+        "utilPct": 69.4
+      },
+      {
+        "hour": 7,
+        "utilPct": 68.9
+      },
+      {
+        "hour": 8,
+        "utilPct": 69.4
+      },
+      {
+        "hour": 9,
+        "utilPct": 70.8
+      },
+      {
+        "hour": 10,
+        "utilPct": 72.7
+      },
+      {
+        "hour": 11,
+        "utilPct": 74.5
+      }
+    ]
+  },
+  {
+    "id": "SHF-2035",
+    "plant": "Monterrey-Bay5",
+    "lineType": "CNC",
+    "plannedHours": 10,
+    "utilizationPct": 82.5,
+    "oeePct": 78.8,
+    "ageDays": 56,
+    "weekBucket": "W04",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 86.0
+      },
+      {
+        "hour": 1,
+        "utilPct": 85.7
+      },
+      {
+        "hour": 2,
+        "utilPct": 84.5
+      },
+      {
+        "hour": 3,
+        "utilPct": 82.7
+      },
+      {
+        "hour": 4,
+        "utilPct": 80.9
+      },
+      {
+        "hour": 5,
+        "utilPct": 79.5
+      },
+      {
+        "hour": 6,
+        "utilPct": 79.0
+      },
+      {
+        "hour": 7,
+        "utilPct": 79.5
+      },
+      {
+        "hour": 8,
+        "utilPct": 80.9
+      },
+      {
+        "hour": 9,
+        "utilPct": 82.8
+      },
+      {
+        "hour": 10,
+        "utilPct": 84.6
+      },
+      {
+        "hour": 11,
+        "utilPct": 85.7
+      }
+    ]
+  },
+  {
+    "id": "SHF-2036",
+    "plant": "Suzhou-Fab1",
+    "lineType": "SMT",
+    "plannedHours": 12,
+    "utilizationPct": 92.4,
+    "oeePct": 90.1,
+    "ageDays": 56,
+    "weekBucket": "W04",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 95.6
+      },
+      {
+        "hour": 1,
+        "utilPct": 94.4
+      },
+      {
+        "hour": 2,
+        "utilPct": 92.6
+      },
+      {
+        "hour": 3,
+        "utilPct": 90.8
+      },
+      {
+        "hour": 4,
+        "utilPct": 89.4
+      },
+      {
+        "hour": 5,
+        "utilPct": 88.9
+      },
+      {
+        "hour": 6,
+        "utilPct": 89.4
+      },
+      {
+        "hour": 7,
+        "utilPct": 90.8
+      },
+      {
+        "hour": 8,
+        "utilPct": 92.7
+      },
+      {
+        "hour": 9,
+        "utilPct": 94.5
+      },
+      {
+        "hour": 10,
+        "utilPct": 95.6
+      },
+      {
+        "hour": 11,
+        "utilPct": 95.9
+      }
+    ]
+  },
+  {
+    "id": "SHF-2037",
+    "plant": "Munich-Cell2",
+    "lineType": "SMT",
+    "plannedHours": 8,
+    "utilizationPct": 87.8,
+    "oeePct": 81.3,
+    "ageDays": 57,
+    "weekBucket": "W04",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 89.8
+      },
+      {
+        "hour": 1,
+        "utilPct": 88.0
+      },
+      {
+        "hour": 2,
+        "utilPct": 86.2
+      },
+      {
+        "hour": 3,
+        "utilPct": 84.8
+      },
+      {
+        "hour": 4,
+        "utilPct": 84.3
+      },
+      {
+        "hour": 5,
+        "utilPct": 84.8
+      },
+      {
+        "hour": 6,
+        "utilPct": 86.2
+      },
+      {
+        "hour": 7,
+        "utilPct": 88.1
+      },
+      {
+        "hour": 8,
+        "utilPct": 89.9
+      },
+      {
+        "hour": 9,
+        "utilPct": 91.0
+      },
+      {
+        "hour": 10,
+        "utilPct": 91.3
+      },
+      {
+        "hour": 11,
+        "utilPct": 90.4
+      }
+    ]
+  },
+  {
+    "id": "SHF-2038",
+    "plant": "Austin-Line3",
+    "lineType": "SMT",
+    "plannedHours": 10,
+    "utilizationPct": 72.4,
+    "oeePct": 67.3,
+    "ageDays": 58,
+    "weekBucket": "W04",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 72.6
+      },
+      {
+        "hour": 1,
+        "utilPct": 70.8
+      },
+      {
+        "hour": 2,
+        "utilPct": 69.4
+      },
+      {
+        "hour": 3,
+        "utilPct": 68.9
+      },
+      {
+        "hour": 4,
+        "utilPct": 69.4
+      },
+      {
+        "hour": 5,
+        "utilPct": 70.8
+      },
+      {
+        "hour": 6,
+        "utilPct": 72.7
+      },
+      {
+        "hour": 7,
+        "utilPct": 74.5
+      },
+      {
+        "hour": 8,
+        "utilPct": 75.6
+      },
+      {
+        "hour": 9,
+        "utilPct": 75.9
+      },
+      {
+        "hour": 10,
+        "utilPct": 75.0
+      },
+      {
+        "hour": 11,
+        "utilPct": 73.4
+      }
+    ]
+  },
+  {
+    "id": "SHF-2039",
+    "plant": "Osaka-Bay4",
+    "lineType": "SMT",
+    "plannedHours": 12,
+    "utilizationPct": 82.5,
+    "oeePct": 78.8,
+    "ageDays": 58,
+    "weekBucket": "W04",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 80.9
+      },
+      {
+        "hour": 1,
+        "utilPct": 79.5
+      },
+      {
+        "hour": 2,
+        "utilPct": 79.0
+      },
+      {
+        "hour": 3,
+        "utilPct": 79.5
+      },
+      {
+        "hour": 4,
+        "utilPct": 80.9
+      },
+      {
+        "hour": 5,
+        "utilPct": 82.8
+      },
+      {
+        "hour": 6,
+        "utilPct": 84.6
+      },
+      {
+        "hour": 7,
+        "utilPct": 85.7
+      },
+      {
+        "hour": 8,
+        "utilPct": 86.0
+      },
+      {
+        "hour": 9,
+        "utilPct": 85.1
+      },
+      {
+        "hour": 10,
+        "utilPct": 83.5
+      },
+      {
+        "hour": 11,
+        "utilPct": 81.6
+      }
+    ]
+  },
+  {
+    "id": "SHF-2040",
+    "plant": "Monterrey-Bay5",
+    "lineType": "SMT",
+    "plannedHours": 8,
+    "utilizationPct": 78.6,
+    "oeePct": 76.3,
+    "ageDays": 59,
+    "weekBucket": "W04",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 75.6
+      },
+      {
+        "hour": 1,
+        "utilPct": 75.1
+      },
+      {
+        "hour": 2,
+        "utilPct": 75.6
+      },
+      {
+        "hour": 3,
+        "utilPct": 77.0
+      },
+      {
+        "hour": 4,
+        "utilPct": 78.9
+      },
+      {
+        "hour": 5,
+        "utilPct": 80.7
+      },
+      {
+        "hour": 6,
+        "utilPct": 81.8
+      },
+      {
+        "hour": 7,
+        "utilPct": 82.1
+      },
+      {
+        "hour": 8,
+        "utilPct": 81.2
+      },
+      {
+        "hour": 9,
+        "utilPct": 79.6
+      },
+      {
+        "hour": 10,
+        "utilPct": 77.7
+      },
+      {
+        "hour": 11,
+        "utilPct": 76.1
+      }
+    ]
+  },
+  {
+    "id": "SHF-2041",
+    "plant": "Suzhou-Fab1",
+    "lineType": "Assembly",
+    "plannedHours": 10,
+    "utilizationPct": 78.6,
+    "oeePct": 72.1,
+    "ageDays": 60,
+    "weekBucket": "W05",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 75.1
+      },
+      {
+        "hour": 1,
+        "utilPct": 75.6
+      },
+      {
+        "hour": 2,
+        "utilPct": 77.0
+      },
+      {
+        "hour": 3,
+        "utilPct": 78.9
+      },
+      {
+        "hour": 4,
+        "utilPct": 80.7
+      },
+      {
+        "hour": 5,
+        "utilPct": 81.8
+      },
+      {
+        "hour": 6,
+        "utilPct": 82.1
+      },
+      {
+        "hour": 7,
+        "utilPct": 81.2
+      },
+      {
+        "hour": 8,
+        "utilPct": 79.6
+      },
+      {
+        "hour": 9,
+        "utilPct": 77.7
+      },
+      {
+        "hour": 10,
+        "utilPct": 76.1
+      },
+      {
+        "hour": 11,
+        "utilPct": 75.2
+      }
+    ]
+  },
+  {
+    "id": "SHF-2042",
+    "plant": "Munich-Cell2",
+    "lineType": "Assembly",
+    "plannedHours": 12,
+    "utilizationPct": 87.8,
+    "oeePct": 82.7,
+    "ageDays": 61,
+    "weekBucket": "W05",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 84.8
+      },
+      {
+        "hour": 1,
+        "utilPct": 86.2
+      },
+      {
+        "hour": 2,
+        "utilPct": 88.1
+      },
+      {
+        "hour": 3,
+        "utilPct": 89.9
+      },
+      {
+        "hour": 4,
+        "utilPct": 91.0
+      },
+      {
+        "hour": 5,
+        "utilPct": 91.3
+      },
+      {
+        "hour": 6,
+        "utilPct": 90.4
+      },
+      {
+        "hour": 7,
+        "utilPct": 88.8
+      },
+      {
+        "hour": 8,
+        "utilPct": 86.9
+      },
+      {
+        "hour": 9,
+        "utilPct": 85.3
+      },
+      {
+        "hour": 10,
+        "utilPct": 84.4
+      },
+      {
+        "hour": 11,
+        "utilPct": 84.5
+      }
+    ]
+  },
+  {
+    "id": "SHF-2043",
+    "plant": "Austin-Line3",
+    "lineType": "Assembly",
+    "plannedHours": 8,
+    "utilizationPct": 82.5,
+    "oeePct": 78.8,
+    "ageDays": 61,
+    "weekBucket": "W05",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 80.9
+      },
+      {
+        "hour": 1,
+        "utilPct": 82.8
+      },
+      {
+        "hour": 2,
+        "utilPct": 84.6
+      },
+      {
+        "hour": 3,
+        "utilPct": 85.7
+      },
+      {
+        "hour": 4,
+        "utilPct": 86.0
+      },
+      {
+        "hour": 5,
+        "utilPct": 85.1
+      },
+      {
+        "hour": 6,
+        "utilPct": 83.5
+      },
+      {
+        "hour": 7,
+        "utilPct": 81.6
+      },
+      {
+        "hour": 8,
+        "utilPct": 80.0
+      },
+      {
+        "hour": 9,
+        "utilPct": 79.1
+      },
+      {
+        "hour": 10,
+        "utilPct": 79.2
+      },
+      {
+        "hour": 11,
+        "utilPct": 80.3
+      }
+    ]
+  },
+  {
+    "id": "SHF-2044",
+    "plant": "Osaka-Bay4",
+    "lineType": "Assembly",
+    "plannedHours": 10,
+    "utilizationPct": 92.4,
+    "oeePct": 90.1,
+    "ageDays": 62,
+    "weekBucket": "W05",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 92.7
+      },
+      {
+        "hour": 1,
+        "utilPct": 94.5
+      },
+      {
+        "hour": 2,
+        "utilPct": 95.6
+      },
+      {
+        "hour": 3,
+        "utilPct": 95.9
+      },
+      {
+        "hour": 4,
+        "utilPct": 95.0
+      },
+      {
+        "hour": 5,
+        "utilPct": 93.4
+      },
+      {
+        "hour": 6,
+        "utilPct": 91.5
+      },
+      {
+        "hour": 7,
+        "utilPct": 89.9
+      },
+      {
+        "hour": 8,
+        "utilPct": 89.0
+      },
+      {
+        "hour": 9,
+        "utilPct": 89.1
+      },
+      {
+        "hour": 10,
+        "utilPct": 90.2
+      },
+      {
+        "hour": 11,
+        "utilPct": 91.9
+      }
+    ]
+  },
+  {
+    "id": "SHF-2045",
+    "plant": "Monterrey-Bay5",
+    "lineType": "Assembly",
+    "plannedHours": 12,
+    "utilizationPct": 78.6,
+    "oeePct": 72.1,
+    "ageDays": 63,
+    "weekBucket": "W05",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 80.7
+      },
+      {
+        "hour": 1,
+        "utilPct": 81.8
+      },
+      {
+        "hour": 2,
+        "utilPct": 82.1
+      },
+      {
+        "hour": 3,
+        "utilPct": 81.2
+      },
+      {
+        "hour": 4,
+        "utilPct": 79.6
+      },
+      {
+        "hour": 5,
+        "utilPct": 77.7
+      },
+      {
+        "hour": 6,
+        "utilPct": 76.1
+      },
+      {
+        "hour": 7,
+        "utilPct": 75.2
+      },
+      {
+        "hour": 8,
+        "utilPct": 75.3
+      },
+      {
+        "hour": 9,
+        "utilPct": 76.4
+      },
+      {
+        "hour": 10,
+        "utilPct": 78.1
+      },
+      {
+        "hour": 11,
+        "utilPct": 80.0
+      }
+    ]
+  },
+  {
+    "id": "SHF-2046",
+    "plant": "Suzhou-Fab1",
+    "lineType": "CNC",
+    "plannedHours": 8,
+    "utilizationPct": 72.4,
+    "oeePct": 67.3,
+    "ageDays": 63,
+    "weekBucket": "W05",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 75.6
+      },
+      {
+        "hour": 1,
+        "utilPct": 75.9
+      },
+      {
+        "hour": 2,
+        "utilPct": 75.0
+      },
+      {
+        "hour": 3,
+        "utilPct": 73.4
+      },
+      {
+        "hour": 4,
+        "utilPct": 71.5
+      },
+      {
+        "hour": 5,
+        "utilPct": 69.9
+      },
+      {
+        "hour": 6,
+        "utilPct": 69.0
+      },
+      {
+        "hour": 7,
+        "utilPct": 69.1
+      },
+      {
+        "hour": 8,
+        "utilPct": 70.2
+      },
+      {
+        "hour": 9,
+        "utilPct": 71.9
+      },
+      {
+        "hour": 10,
+        "utilPct": 73.8
+      },
+      {
+        "hour": 11,
+        "utilPct": 75.3
+      }
+    ]
+  },
+  {
+    "id": "SHF-2047",
+    "plant": "Munich-Cell2",
+    "lineType": "CNC",
+    "plannedHours": 10,
+    "utilizationPct": 82.5,
+    "oeePct": 78.8,
+    "ageDays": 64,
+    "weekBucket": "W05",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 86.0
+      },
+      {
+        "hour": 1,
+        "utilPct": 85.1
+      },
+      {
+        "hour": 2,
+        "utilPct": 83.5
+      },
+      {
+        "hour": 3,
+        "utilPct": 81.6
+      },
+      {
+        "hour": 4,
+        "utilPct": 80.0
+      },
+      {
+        "hour": 5,
+        "utilPct": 79.1
+      },
+      {
+        "hour": 6,
+        "utilPct": 79.2
+      },
+      {
+        "hour": 7,
+        "utilPct": 80.3
+      },
+      {
+        "hour": 8,
+        "utilPct": 82.0
+      },
+      {
+        "hour": 9,
+        "utilPct": 83.9
+      },
+      {
+        "hour": 10,
+        "utilPct": 85.4
+      },
+      {
+        "hour": 11,
+        "utilPct": 86.0
+      }
+    ]
+  },
+  {
+    "id": "SHF-2048",
+    "plant": "Austin-Line3",
+    "lineType": "CNC",
+    "plannedHours": 12,
+    "utilizationPct": 92.4,
+    "oeePct": 90.1,
+    "ageDays": 65,
+    "weekBucket": "W05",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 95.0
+      },
+      {
+        "hour": 1,
+        "utilPct": 93.4
+      },
+      {
+        "hour": 2,
+        "utilPct": 91.5
+      },
+      {
+        "hour": 3,
+        "utilPct": 89.9
+      },
+      {
+        "hour": 4,
+        "utilPct": 89.0
+      },
+      {
+        "hour": 5,
+        "utilPct": 89.1
+      },
+      {
+        "hour": 6,
+        "utilPct": 90.2
+      },
+      {
+        "hour": 7,
+        "utilPct": 91.9
+      },
+      {
+        "hour": 8,
+        "utilPct": 93.8
+      },
+      {
+        "hour": 9,
+        "utilPct": 95.3
+      },
+      {
+        "hour": 10,
+        "utilPct": 95.9
+      },
+      {
+        "hour": 11,
+        "utilPct": 95.5
+      }
+    ]
+  },
+  {
+    "id": "SHF-2049",
+    "plant": "Osaka-Bay4",
+    "lineType": "CNC",
+    "plannedHours": 8,
+    "utilizationPct": 87.8,
+    "oeePct": 81.3,
+    "ageDays": 66,
+    "weekBucket": "W05",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 88.8
+      },
+      {
+        "hour": 1,
+        "utilPct": 86.9
+      },
+      {
+        "hour": 2,
+        "utilPct": 85.3
+      },
+      {
+        "hour": 3,
+        "utilPct": 84.4
+      },
+      {
+        "hour": 4,
+        "utilPct": 84.5
+      },
+      {
+        "hour": 5,
+        "utilPct": 85.6
+      },
+      {
+        "hour": 6,
+        "utilPct": 87.3
+      },
+      {
+        "hour": 7,
+        "utilPct": 89.2
+      },
+      {
+        "hour": 8,
+        "utilPct": 90.7
+      },
+      {
+        "hour": 9,
+        "utilPct": 91.3
+      },
+      {
+        "hour": 10,
+        "utilPct": 90.9
+      },
+      {
+        "hour": 11,
+        "utilPct": 89.6
+      }
+    ]
+  },
+  {
+    "id": "SHF-2050",
+    "plant": "Monterrey-Bay5",
+    "lineType": "CNC",
+    "plannedHours": 10,
+    "utilizationPct": 72.4,
+    "oeePct": 67.3,
+    "ageDays": 66,
+    "weekBucket": "W05",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 71.5
+      },
+      {
+        "hour": 1,
+        "utilPct": 69.9
+      },
+      {
+        "hour": 2,
+        "utilPct": 69.0
+      },
+      {
+        "hour": 3,
+        "utilPct": 69.1
+      },
+      {
+        "hour": 4,
+        "utilPct": 70.2
+      },
+      {
+        "hour": 5,
+        "utilPct": 71.9
+      },
+      {
+        "hour": 6,
+        "utilPct": 73.8
+      },
+      {
+        "hour": 7,
+        "utilPct": 75.3
+      },
+      {
+        "hour": 8,
+        "utilPct": 75.9
+      },
+      {
+        "hour": 9,
+        "utilPct": 75.5
+      },
+      {
+        "hour": 10,
+        "utilPct": 74.2
+      },
+      {
+        "hour": 11,
+        "utilPct": 72.4
+      }
+    ]
+  },
+  {
+    "id": "SHF-2051",
+    "plant": "Suzhou-Fab1",
+    "lineType": "SMT",
+    "plannedHours": 12,
+    "utilizationPct": 72.4,
+    "oeePct": 68.7,
+    "ageDays": 67,
+    "weekBucket": "W06",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 69.9
+      },
+      {
+        "hour": 1,
+        "utilPct": 69.0
+      },
+      {
+        "hour": 2,
+        "utilPct": 69.1
+      },
+      {
+        "hour": 3,
+        "utilPct": 70.2
+      },
+      {
+        "hour": 4,
+        "utilPct": 71.9
+      },
+      {
+        "hour": 5,
+        "utilPct": 73.8
+      },
+      {
+        "hour": 6,
+        "utilPct": 75.3
+      },
+      {
+        "hour": 7,
+        "utilPct": 75.9
+      },
+      {
+        "hour": 8,
+        "utilPct": 75.5
+      },
+      {
+        "hour": 9,
+        "utilPct": 74.2
+      },
+      {
+        "hour": 10,
+        "utilPct": 72.4
+      },
+      {
+        "hour": 11,
+        "utilPct": 70.5
+      }
+    ]
+  },
+  {
+    "id": "SHF-2052",
+    "plant": "Munich-Cell2",
+    "lineType": "SMT",
+    "plannedHours": 8,
+    "utilizationPct": 92.4,
+    "oeePct": 90.1,
+    "ageDays": 68,
+    "weekBucket": "W06",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 89.0
+      },
+      {
+        "hour": 1,
+        "utilPct": 89.1
+      },
+      {
+        "hour": 2,
+        "utilPct": 90.2
+      },
+      {
+        "hour": 3,
+        "utilPct": 91.9
+      },
+      {
+        "hour": 4,
+        "utilPct": 93.8
+      },
+      {
+        "hour": 5,
+        "utilPct": 95.3
+      },
+      {
+        "hour": 6,
+        "utilPct": 95.9
+      },
+      {
+        "hour": 7,
+        "utilPct": 95.5
+      },
+      {
+        "hour": 8,
+        "utilPct": 94.2
+      },
+      {
+        "hour": 9,
+        "utilPct": 92.4
+      },
+      {
+        "hour": 10,
+        "utilPct": 90.5
+      },
+      {
+        "hour": 11,
+        "utilPct": 89.3
+      }
+    ]
+  },
+  {
+    "id": "SHF-2053",
+    "plant": "Austin-Line3",
+    "lineType": "SMT",
+    "plannedHours": 10,
+    "utilizationPct": 78.6,
+    "oeePct": 72.1,
+    "ageDays": 68,
+    "weekBucket": "W06",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 75.3
+      },
+      {
+        "hour": 1,
+        "utilPct": 76.4
+      },
+      {
+        "hour": 2,
+        "utilPct": 78.1
+      },
+      {
+        "hour": 3,
+        "utilPct": 80.0
+      },
+      {
+        "hour": 4,
+        "utilPct": 81.5
+      },
+      {
+        "hour": 5,
+        "utilPct": 82.1
+      },
+      {
+        "hour": 6,
+        "utilPct": 81.7
+      },
+      {
+        "hour": 7,
+        "utilPct": 80.4
+      },
+      {
+        "hour": 8,
+        "utilPct": 78.6
+      },
+      {
+        "hour": 9,
+        "utilPct": 76.7
+      },
+      {
+        "hour": 10,
+        "utilPct": 75.5
+      },
+      {
+        "hour": 11,
+        "utilPct": 75.1
+      }
+    ]
+  },
+  {
+    "id": "SHF-2054",
+    "plant": "Osaka-Bay4",
+    "lineType": "SMT",
+    "plannedHours": 12,
+    "utilizationPct": 87.8,
+    "oeePct": 82.7,
+    "ageDays": 69,
+    "weekBucket": "W06",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 85.6
+      },
+      {
+        "hour": 1,
+        "utilPct": 87.3
+      },
+      {
+        "hour": 2,
+        "utilPct": 89.2
+      },
+      {
+        "hour": 3,
+        "utilPct": 90.7
+      },
+      {
+        "hour": 4,
+        "utilPct": 91.3
+      },
+      {
+        "hour": 5,
+        "utilPct": 90.9
+      },
+      {
+        "hour": 6,
+        "utilPct": 89.6
+      },
+      {
+        "hour": 7,
+        "utilPct": 87.8
+      },
+      {
+        "hour": 8,
+        "utilPct": 85.9
+      },
+      {
+        "hour": 9,
+        "utilPct": 84.7
+      },
+      {
+        "hour": 10,
+        "utilPct": 84.3
+      },
+      {
+        "hour": 11,
+        "utilPct": 85.0
+      }
+    ]
+  },
+  {
+    "id": "SHF-2055",
+    "plant": "Monterrey-Bay5",
+    "lineType": "SMT",
+    "plannedHours": 8,
+    "utilizationPct": 82.5,
+    "oeePct": 78.8,
+    "ageDays": 70,
+    "weekBucket": "W06",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 82.0
+      },
+      {
+        "hour": 1,
+        "utilPct": 83.9
+      },
+      {
+        "hour": 2,
+        "utilPct": 85.4
+      },
+      {
+        "hour": 3,
+        "utilPct": 86.0
+      },
+      {
+        "hour": 4,
+        "utilPct": 85.6
+      },
+      {
+        "hour": 5,
+        "utilPct": 84.3
+      },
+      {
+        "hour": 6,
+        "utilPct": 82.5
+      },
+      {
+        "hour": 7,
+        "utilPct": 80.6
+      },
+      {
+        "hour": 8,
+        "utilPct": 79.4
+      },
+      {
+        "hour": 9,
+        "utilPct": 79.0
+      },
+      {
+        "hour": 10,
+        "utilPct": 79.7
+      },
+      {
+        "hour": 11,
+        "utilPct": 81.2
+      }
+    ]
+  },
+  {
+    "id": "SHF-2056",
+    "plant": "Suzhou-Fab1",
+    "lineType": "Assembly",
+    "plannedHours": 10,
+    "utilizationPct": 92.4,
+    "oeePct": 90.1,
+    "ageDays": 70,
+    "weekBucket": "W06",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 93.8
+      },
+      {
+        "hour": 1,
+        "utilPct": 95.3
+      },
+      {
+        "hour": 2,
+        "utilPct": 95.9
+      },
+      {
+        "hour": 3,
+        "utilPct": 95.5
+      },
+      {
+        "hour": 4,
+        "utilPct": 94.2
+      },
+      {
+        "hour": 5,
+        "utilPct": 92.4
+      },
+      {
+        "hour": 6,
+        "utilPct": 90.5
+      },
+      {
+        "hour": 7,
+        "utilPct": 89.3
+      },
+      {
+        "hour": 8,
+        "utilPct": 88.9
+      },
+      {
+        "hour": 9,
+        "utilPct": 89.6
+      },
+      {
+        "hour": 10,
+        "utilPct": 91.1
+      },
+      {
+        "hour": 11,
+        "utilPct": 93.0
+      }
+    ]
+  },
+  {
+    "id": "SHF-2057",
+    "plant": "Munich-Cell2",
+    "lineType": "Assembly",
+    "plannedHours": 12,
+    "utilizationPct": 78.6,
+    "oeePct": 72.1,
+    "ageDays": 71,
+    "weekBucket": "W06",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 81.5
+      },
+      {
+        "hour": 1,
+        "utilPct": 82.1
+      },
+      {
+        "hour": 2,
+        "utilPct": 81.7
+      },
+      {
+        "hour": 3,
+        "utilPct": 80.4
+      },
+      {
+        "hour": 4,
+        "utilPct": 78.6
+      },
+      {
+        "hour": 5,
+        "utilPct": 76.7
+      },
+      {
+        "hour": 6,
+        "utilPct": 75.5
+      },
+      {
+        "hour": 7,
+        "utilPct": 75.1
+      },
+      {
+        "hour": 8,
+        "utilPct": 75.8
+      },
+      {
+        "hour": 9,
+        "utilPct": 77.3
+      },
+      {
+        "hour": 10,
+        "utilPct": 79.2
+      },
+      {
+        "hour": 11,
+        "utilPct": 80.9
+      }
+    ]
+  },
+  {
+    "id": "SHF-2058",
+    "plant": "Austin-Line3",
+    "lineType": "Assembly",
+    "plannedHours": 8,
+    "utilizationPct": 72.4,
+    "oeePct": 67.3,
+    "ageDays": 72,
+    "weekBucket": "W06",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 75.9
+      },
+      {
+        "hour": 1,
+        "utilPct": 75.5
+      },
+      {
+        "hour": 2,
+        "utilPct": 74.2
+      },
+      {
+        "hour": 3,
+        "utilPct": 72.4
+      },
+      {
+        "hour": 4,
+        "utilPct": 70.5
+      },
+      {
+        "hour": 5,
+        "utilPct": 69.3
+      },
+      {
+        "hour": 6,
+        "utilPct": 68.9
+      },
+      {
+        "hour": 7,
+        "utilPct": 69.6
+      },
+      {
+        "hour": 8,
+        "utilPct": 71.1
+      },
+      {
+        "hour": 9,
+        "utilPct": 73.0
+      },
+      {
+        "hour": 10,
+        "utilPct": 74.7
+      },
+      {
+        "hour": 11,
+        "utilPct": 75.7
+      }
+    ]
+  },
+  {
+    "id": "SHF-2059",
+    "plant": "Osaka-Bay4",
+    "lineType": "Assembly",
+    "plannedHours": 10,
+    "utilizationPct": 82.5,
+    "oeePct": 78.8,
+    "ageDays": 73,
+    "weekBucket": "W06",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 85.6
+      },
+      {
+        "hour": 1,
+        "utilPct": 84.3
+      },
+      {
+        "hour": 2,
+        "utilPct": 82.5
+      },
+      {
+        "hour": 3,
+        "utilPct": 80.6
+      },
+      {
+        "hour": 4,
+        "utilPct": 79.4
+      },
+      {
+        "hour": 5,
+        "utilPct": 79.0
+      },
+      {
+        "hour": 6,
+        "utilPct": 79.7
+      },
+      {
+        "hour": 7,
+        "utilPct": 81.2
+      },
+      {
+        "hour": 8,
+        "utilPct": 83.1
+      },
+      {
+        "hour": 9,
+        "utilPct": 84.8
+      },
+      {
+        "hour": 10,
+        "utilPct": 85.8
+      },
+      {
+        "hour": 11,
+        "utilPct": 85.9
+      }
+    ]
+  },
+  {
+    "id": "SHF-2060",
+    "plant": "Monterrey-Bay5",
+    "lineType": "Assembly",
+    "plannedHours": 12,
+    "utilizationPct": 92.4,
+    "oeePct": 90.1,
+    "ageDays": 73,
+    "weekBucket": "W06",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 94.2
+      },
+      {
+        "hour": 1,
+        "utilPct": 92.4
+      },
+      {
+        "hour": 2,
+        "utilPct": 90.5
+      },
+      {
+        "hour": 3,
+        "utilPct": 89.3
+      },
+      {
+        "hour": 4,
+        "utilPct": 88.9
+      },
+      {
+        "hour": 5,
+        "utilPct": 89.6
+      },
+      {
+        "hour": 6,
+        "utilPct": 91.1
+      },
+      {
+        "hour": 7,
+        "utilPct": 93.0
+      },
+      {
+        "hour": 8,
+        "utilPct": 94.7
+      },
+      {
+        "hour": 9,
+        "utilPct": 95.7
+      },
+      {
+        "hour": 10,
+        "utilPct": 95.8
+      },
+      {
+        "hour": 11,
+        "utilPct": 94.8
+      }
+    ]
+  },
+  {
+    "id": "SHF-2061",
+    "plant": "Suzhou-Fab1",
+    "lineType": "CNC",
+    "plannedHours": 8,
+    "utilizationPct": 78.6,
+    "oeePct": 72.1,
+    "ageDays": 74,
+    "weekBucket": "W07",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 78.6
+      },
+      {
+        "hour": 1,
+        "utilPct": 76.7
+      },
+      {
+        "hour": 2,
+        "utilPct": 75.5
+      },
+      {
+        "hour": 3,
+        "utilPct": 75.1
+      },
+      {
+        "hour": 4,
+        "utilPct": 75.8
+      },
+      {
+        "hour": 5,
+        "utilPct": 77.3
+      },
+      {
+        "hour": 6,
+        "utilPct": 79.2
+      },
+      {
+        "hour": 7,
+        "utilPct": 80.9
+      },
+      {
+        "hour": 8,
+        "utilPct": 81.9
+      },
+      {
+        "hour": 9,
+        "utilPct": 82.0
+      },
+      {
+        "hour": 10,
+        "utilPct": 81.0
+      },
+      {
+        "hour": 11,
+        "utilPct": 79.4
+      }
+    ]
+  },
+  {
+    "id": "SHF-2062",
+    "plant": "Munich-Cell2",
+    "lineType": "CNC",
+    "plannedHours": 10,
+    "utilizationPct": 87.8,
+    "oeePct": 82.7,
+    "ageDays": 75,
+    "weekBucket": "W07",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 85.9
+      },
+      {
+        "hour": 1,
+        "utilPct": 84.7
+      },
+      {
+        "hour": 2,
+        "utilPct": 84.3
+      },
+      {
+        "hour": 3,
+        "utilPct": 85.0
+      },
+      {
+        "hour": 4,
+        "utilPct": 86.5
+      },
+      {
+        "hour": 5,
+        "utilPct": 88.4
+      },
+      {
+        "hour": 6,
+        "utilPct": 90.1
+      },
+      {
+        "hour": 7,
+        "utilPct": 91.1
+      },
+      {
+        "hour": 8,
+        "utilPct": 91.2
+      },
+      {
+        "hour": 9,
+        "utilPct": 90.2
+      },
+      {
+        "hour": 10,
+        "utilPct": 88.6
+      },
+      {
+        "hour": 11,
+        "utilPct": 86.7
+      }
+    ]
+  },
+  {
+    "id": "SHF-2063",
+    "plant": "Austin-Line3",
+    "lineType": "CNC",
+    "plannedHours": 12,
+    "utilizationPct": 72.4,
+    "oeePct": 68.7,
+    "ageDays": 75,
+    "weekBucket": "W07",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 69.3
+      },
+      {
+        "hour": 1,
+        "utilPct": 68.9
+      },
+      {
+        "hour": 2,
+        "utilPct": 69.6
+      },
+      {
+        "hour": 3,
+        "utilPct": 71.1
+      },
+      {
+        "hour": 4,
+        "utilPct": 73.0
+      },
+      {
+        "hour": 5,
+        "utilPct": 74.7
+      },
+      {
+        "hour": 6,
+        "utilPct": 75.7
+      },
+      {
+        "hour": 7,
+        "utilPct": 75.8
+      },
+      {
+        "hour": 8,
+        "utilPct": 74.8
+      },
+      {
+        "hour": 9,
+        "utilPct": 73.2
+      },
+      {
+        "hour": 10,
+        "utilPct": 71.3
+      },
+      {
+        "hour": 11,
+        "utilPct": 69.7
+      }
+    ]
+  },
+  {
+    "id": "SHF-2064",
+    "plant": "Osaka-Bay4",
+    "lineType": "CNC",
+    "plannedHours": 8,
+    "utilizationPct": 92.4,
+    "oeePct": 90.1,
+    "ageDays": 76,
+    "weekBucket": "W07",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 88.9
+      },
+      {
+        "hour": 1,
+        "utilPct": 89.6
+      },
+      {
+        "hour": 2,
+        "utilPct": 91.1
+      },
+      {
+        "hour": 3,
+        "utilPct": 93.0
+      },
+      {
+        "hour": 4,
+        "utilPct": 94.7
+      },
+      {
+        "hour": 5,
+        "utilPct": 95.7
+      },
+      {
+        "hour": 6,
+        "utilPct": 95.8
+      },
+      {
+        "hour": 7,
+        "utilPct": 94.8
+      },
+      {
+        "hour": 8,
+        "utilPct": 93.2
+      },
+      {
+        "hour": 9,
+        "utilPct": 91.3
+      },
+      {
+        "hour": 10,
+        "utilPct": 89.7
+      },
+      {
+        "hour": 11,
+        "utilPct": 88.9
+      }
+    ]
+  },
+  {
+    "id": "SHF-2065",
+    "plant": "Monterrey-Bay5",
+    "lineType": "CNC",
+    "plannedHours": 10,
+    "utilizationPct": 78.6,
+    "oeePct": 72.1,
+    "ageDays": 77,
+    "weekBucket": "W07",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 75.8
+      },
+      {
+        "hour": 1,
+        "utilPct": 77.3
+      },
+      {
+        "hour": 2,
+        "utilPct": 79.2
+      },
+      {
+        "hour": 3,
+        "utilPct": 80.9
+      },
+      {
+        "hour": 4,
+        "utilPct": 81.9
+      },
+      {
+        "hour": 5,
+        "utilPct": 82.0
+      },
+      {
+        "hour": 6,
+        "utilPct": 81.0
+      },
+      {
+        "hour": 7,
+        "utilPct": 79.4
+      },
+      {
+        "hour": 8,
+        "utilPct": 77.5
+      },
+      {
+        "hour": 9,
+        "utilPct": 75.9
+      },
+      {
+        "hour": 10,
+        "utilPct": 75.1
+      },
+      {
+        "hour": 11,
+        "utilPct": 75.4
+      }
+    ]
+  },
+  {
+    "id": "SHF-2066",
+    "plant": "Suzhou-Fab1",
+    "lineType": "SMT",
+    "plannedHours": 12,
+    "utilizationPct": 87.8,
+    "oeePct": 82.7,
+    "ageDays": 78,
+    "weekBucket": "W07",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 86.5
+      },
+      {
+        "hour": 1,
+        "utilPct": 88.4
+      },
+      {
+        "hour": 2,
+        "utilPct": 90.1
+      },
+      {
+        "hour": 3,
+        "utilPct": 91.1
+      },
+      {
+        "hour": 4,
+        "utilPct": 91.2
+      },
+      {
+        "hour": 5,
+        "utilPct": 90.2
+      },
+      {
+        "hour": 6,
+        "utilPct": 88.6
+      },
+      {
+        "hour": 7,
+        "utilPct": 86.7
+      },
+      {
+        "hour": 8,
+        "utilPct": 85.1
+      },
+      {
+        "hour": 9,
+        "utilPct": 84.3
+      },
+      {
+        "hour": 10,
+        "utilPct": 84.6
+      },
+      {
+        "hour": 11,
+        "utilPct": 85.8
+      }
+    ]
+  },
+  {
+    "id": "SHF-2067",
+    "plant": "Munich-Cell2",
+    "lineType": "SMT",
+    "plannedHours": 8,
+    "utilizationPct": 82.5,
+    "oeePct": 78.8,
+    "ageDays": 78,
+    "weekBucket": "W07",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 83.1
+      },
+      {
+        "hour": 1,
+        "utilPct": 84.8
+      },
+      {
+        "hour": 2,
+        "utilPct": 85.8
+      },
+      {
+        "hour": 3,
+        "utilPct": 85.9
+      },
+      {
+        "hour": 4,
+        "utilPct": 84.9
+      },
+      {
+        "hour": 5,
+        "utilPct": 83.3
+      },
+      {
+        "hour": 6,
+        "utilPct": 81.4
+      },
+      {
+        "hour": 7,
+        "utilPct": 79.8
+      },
+      {
+        "hour": 8,
+        "utilPct": 79.0
+      },
+      {
+        "hour": 9,
+        "utilPct": 79.3
+      },
+      {
+        "hour": 10,
+        "utilPct": 80.5
+      },
+      {
+        "hour": 11,
+        "utilPct": 82.3
+      }
+    ]
+  },
+  {
+    "id": "SHF-2068",
+    "plant": "Austin-Line3",
+    "lineType": "SMT",
+    "plannedHours": 10,
+    "utilizationPct": 92.4,
+    "oeePct": 90.1,
+    "ageDays": 79,
+    "weekBucket": "W07",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 94.7
+      },
+      {
+        "hour": 1,
+        "utilPct": 95.7
+      },
+      {
+        "hour": 2,
+        "utilPct": 95.8
+      },
+      {
+        "hour": 3,
+        "utilPct": 94.8
+      },
+      {
+        "hour": 4,
+        "utilPct": 93.2
+      },
+      {
+        "hour": 5,
+        "utilPct": 91.3
+      },
+      {
+        "hour": 6,
+        "utilPct": 89.7
+      },
+      {
+        "hour": 7,
+        "utilPct": 88.9
+      },
+      {
+        "hour": 8,
+        "utilPct": 89.2
+      },
+      {
+        "hour": 9,
+        "utilPct": 90.4
+      },
+      {
+        "hour": 10,
+        "utilPct": 92.2
+      },
+      {
+        "hour": 11,
+        "utilPct": 94.0
+      }
+    ]
+  },
+  {
+    "id": "SHF-2069",
+    "plant": "Osaka-Bay4",
+    "lineType": "SMT",
+    "plannedHours": 12,
+    "utilizationPct": 78.6,
+    "oeePct": 72.1,
+    "ageDays": 80,
+    "weekBucket": "W07",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 81.9
+      },
+      {
+        "hour": 1,
+        "utilPct": 82.0
+      },
+      {
+        "hour": 2,
+        "utilPct": 81.0
+      },
+      {
+        "hour": 3,
+        "utilPct": 79.4
+      },
+      {
+        "hour": 4,
+        "utilPct": 77.5
+      },
+      {
+        "hour": 5,
+        "utilPct": 75.9
+      },
+      {
+        "hour": 6,
+        "utilPct": 75.1
+      },
+      {
+        "hour": 7,
+        "utilPct": 75.4
+      },
+      {
+        "hour": 8,
+        "utilPct": 76.6
+      },
+      {
+        "hour": 9,
+        "utilPct": 78.4
+      },
+      {
+        "hour": 10,
+        "utilPct": 80.2
+      },
+      {
+        "hour": 11,
+        "utilPct": 81.6
+      }
+    ]
+  },
+  {
+    "id": "SHF-2070",
+    "plant": "Monterrey-Bay5",
+    "lineType": "SMT",
+    "plannedHours": 8,
+    "utilizationPct": 72.4,
+    "oeePct": 67.3,
+    "ageDays": 80,
+    "weekBucket": "W07",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 75.8
+      },
+      {
+        "hour": 1,
+        "utilPct": 74.8
+      },
+      {
+        "hour": 2,
+        "utilPct": 73.2
+      },
+      {
+        "hour": 3,
+        "utilPct": 71.3
+      },
+      {
+        "hour": 4,
+        "utilPct": 69.7
+      },
+      {
+        "hour": 5,
+        "utilPct": 68.9
+      },
+      {
+        "hour": 6,
+        "utilPct": 69.2
+      },
+      {
+        "hour": 7,
+        "utilPct": 70.4
+      },
+      {
+        "hour": 8,
+        "utilPct": 72.2
+      },
+      {
+        "hour": 9,
+        "utilPct": 74.0
+      },
+      {
+        "hour": 10,
+        "utilPct": 75.4
+      },
+      {
+        "hour": 11,
+        "utilPct": 75.9
+      }
+    ]
+  },
+  {
+    "id": "SHF-2071",
+    "plant": "Suzhou-Fab1",
+    "lineType": "Assembly",
+    "plannedHours": 10,
+    "utilizationPct": 72.4,
+    "oeePct": 68.7,
+    "ageDays": 81,
+    "weekBucket": "W08",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 74.8
+      },
+      {
+        "hour": 1,
+        "utilPct": 73.2
+      },
+      {
+        "hour": 2,
+        "utilPct": 71.3
+      },
+      {
+        "hour": 3,
+        "utilPct": 69.7
+      },
+      {
+        "hour": 4,
+        "utilPct": 68.9
+      },
+      {
+        "hour": 5,
+        "utilPct": 69.2
+      },
+      {
+        "hour": 6,
+        "utilPct": 70.4
+      },
+      {
+        "hour": 7,
+        "utilPct": 72.2
+      },
+      {
+        "hour": 8,
+        "utilPct": 74.0
+      },
+      {
+        "hour": 9,
+        "utilPct": 75.4
+      },
+      {
+        "hour": 10,
+        "utilPct": 75.9
+      },
+      {
+        "hour": 11,
+        "utilPct": 75.4
+      }
+    ]
+  },
+  {
+    "id": "SHF-2072",
+    "plant": "Munich-Cell2",
+    "lineType": "Assembly",
+    "plannedHours": 12,
+    "utilizationPct": 82.5,
+    "oeePct": 80.2,
+    "ageDays": 82,
+    "weekBucket": "W08",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 83.3
+      },
+      {
+        "hour": 1,
+        "utilPct": 81.4
+      },
+      {
+        "hour": 2,
+        "utilPct": 79.8
+      },
+      {
+        "hour": 3,
+        "utilPct": 79.0
+      },
+      {
+        "hour": 4,
+        "utilPct": 79.3
+      },
+      {
+        "hour": 5,
+        "utilPct": 80.5
+      },
+      {
+        "hour": 6,
+        "utilPct": 82.3
+      },
+      {
+        "hour": 7,
+        "utilPct": 84.1
+      },
+      {
+        "hour": 8,
+        "utilPct": 85.5
+      },
+      {
+        "hour": 9,
+        "utilPct": 86.0
+      },
+      {
+        "hour": 10,
+        "utilPct": 85.5
+      },
+      {
+        "hour": 11,
+        "utilPct": 84.0
+      }
+    ]
+  },
+  {
+    "id": "SHF-2073",
+    "plant": "Austin-Line3",
+    "lineType": "Assembly",
+    "plannedHours": 8,
+    "utilizationPct": 78.6,
+    "oeePct": 72.1,
+    "ageDays": 83,
+    "weekBucket": "W08",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 77.5
+      },
+      {
+        "hour": 1,
+        "utilPct": 75.9
+      },
+      {
+        "hour": 2,
+        "utilPct": 75.1
+      },
+      {
+        "hour": 3,
+        "utilPct": 75.4
+      },
+      {
+        "hour": 4,
+        "utilPct": 76.6
+      },
+      {
+        "hour": 5,
+        "utilPct": 78.4
+      },
+      {
+        "hour": 6,
+        "utilPct": 80.2
+      },
+      {
+        "hour": 7,
+        "utilPct": 81.6
+      },
+      {
+        "hour": 8,
+        "utilPct": 82.1
+      },
+      {
+        "hour": 9,
+        "utilPct": 81.6
+      },
+      {
+        "hour": 10,
+        "utilPct": 80.1
+      },
+      {
+        "hour": 11,
+        "utilPct": 78.3
+      }
+    ]
+  },
+  {
+    "id": "SHF-2074",
+    "plant": "Osaka-Bay4",
+    "lineType": "Assembly",
+    "plannedHours": 10,
+    "utilizationPct": 87.8,
+    "oeePct": 82.7,
+    "ageDays": 83,
+    "weekBucket": "W08",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 85.1
+      },
+      {
+        "hour": 1,
+        "utilPct": 84.3
+      },
+      {
+        "hour": 2,
+        "utilPct": 84.6
+      },
+      {
+        "hour": 3,
+        "utilPct": 85.8
+      },
+      {
+        "hour": 4,
+        "utilPct": 87.6
+      },
+      {
+        "hour": 5,
+        "utilPct": 89.4
+      },
+      {
+        "hour": 6,
+        "utilPct": 90.8
+      },
+      {
+        "hour": 7,
+        "utilPct": 91.3
+      },
+      {
+        "hour": 8,
+        "utilPct": 90.8
+      },
+      {
+        "hour": 9,
+        "utilPct": 89.3
+      },
+      {
+        "hour": 10,
+        "utilPct": 87.5
+      },
+      {
+        "hour": 11,
+        "utilPct": 85.7
+      }
+    ]
+  },
+  {
+    "id": "SHF-2075",
+    "plant": "Monterrey-Bay5",
+    "lineType": "Assembly",
+    "plannedHours": 12,
+    "utilizationPct": 72.4,
+    "oeePct": 68.7,
+    "ageDays": 84,
+    "weekBucket": "W08",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 68.9
+      },
+      {
+        "hour": 1,
+        "utilPct": 69.2
+      },
+      {
+        "hour": 2,
+        "utilPct": 70.4
+      },
+      {
+        "hour": 3,
+        "utilPct": 72.2
+      },
+      {
+        "hour": 4,
+        "utilPct": 74.0
+      },
+      {
+        "hour": 5,
+        "utilPct": 75.4
+      },
+      {
+        "hour": 6,
+        "utilPct": 75.9
+      },
+      {
+        "hour": 7,
+        "utilPct": 75.4
+      },
+      {
+        "hour": 8,
+        "utilPct": 73.9
+      },
+      {
+        "hour": 9,
+        "utilPct": 72.1
+      },
+      {
+        "hour": 10,
+        "utilPct": 70.3
+      },
+      {
+        "hour": 11,
+        "utilPct": 69.1
+      }
+    ]
+  },
+  {
+    "id": "SHF-2076",
+    "plant": "Suzhou-Fab1",
+    "lineType": "CNC",
+    "plannedHours": 8,
+    "utilizationPct": 92.4,
+    "oeePct": 90.1,
+    "ageDays": 85,
+    "weekBucket": "W08",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 89.2
+      },
+      {
+        "hour": 1,
+        "utilPct": 90.4
+      },
+      {
+        "hour": 2,
+        "utilPct": 92.2
+      },
+      {
+        "hour": 3,
+        "utilPct": 94.0
+      },
+      {
+        "hour": 4,
+        "utilPct": 95.4
+      },
+      {
+        "hour": 5,
+        "utilPct": 95.9
+      },
+      {
+        "hour": 6,
+        "utilPct": 95.4
+      },
+      {
+        "hour": 7,
+        "utilPct": 93.9
+      },
+      {
+        "hour": 8,
+        "utilPct": 92.1
+      },
+      {
+        "hour": 9,
+        "utilPct": 90.3
+      },
+      {
+        "hour": 10,
+        "utilPct": 89.1
+      },
+      {
+        "hour": 11,
+        "utilPct": 89.0
+      }
+    ]
+  },
+  {
+    "id": "SHF-2077",
+    "plant": "Munich-Cell2",
+    "lineType": "CNC",
+    "plannedHours": 10,
+    "utilizationPct": 78.6,
+    "oeePct": 72.1,
+    "ageDays": 85,
+    "weekBucket": "W08",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 76.6
+      },
+      {
+        "hour": 1,
+        "utilPct": 78.4
+      },
+      {
+        "hour": 2,
+        "utilPct": 80.2
+      },
+      {
+        "hour": 3,
+        "utilPct": 81.6
+      },
+      {
+        "hour": 4,
+        "utilPct": 82.1
+      },
+      {
+        "hour": 5,
+        "utilPct": 81.6
+      },
+      {
+        "hour": 6,
+        "utilPct": 80.1
+      },
+      {
+        "hour": 7,
+        "utilPct": 78.3
+      },
+      {
+        "hour": 8,
+        "utilPct": 76.5
+      },
+      {
+        "hour": 9,
+        "utilPct": 75.3
+      },
+      {
+        "hour": 10,
+        "utilPct": 75.2
+      },
+      {
+        "hour": 11,
+        "utilPct": 76.0
+      }
+    ]
+  },
+  {
+    "id": "SHF-2078",
+    "plant": "Austin-Line3",
+    "lineType": "CNC",
+    "plannedHours": 12,
+    "utilizationPct": 87.8,
+    "oeePct": 82.7,
+    "ageDays": 86,
+    "weekBucket": "W08",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 87.6
+      },
+      {
+        "hour": 1,
+        "utilPct": 89.4
+      },
+      {
+        "hour": 2,
+        "utilPct": 90.8
+      },
+      {
+        "hour": 3,
+        "utilPct": 91.3
+      },
+      {
+        "hour": 4,
+        "utilPct": 90.8
+      },
+      {
+        "hour": 5,
+        "utilPct": 89.3
+      },
+      {
+        "hour": 6,
+        "utilPct": 87.5
+      },
+      {
+        "hour": 7,
+        "utilPct": 85.7
+      },
+      {
+        "hour": 8,
+        "utilPct": 84.5
+      },
+      {
+        "hour": 9,
+        "utilPct": 84.4
+      },
+      {
+        "hour": 10,
+        "utilPct": 85.2
+      },
+      {
+        "hour": 11,
+        "utilPct": 86.8
+      }
+    ]
+  },
+  {
+    "id": "SHF-2079",
+    "plant": "Osaka-Bay4",
+    "lineType": "CNC",
+    "plannedHours": 8,
+    "utilizationPct": 82.5,
+    "oeePct": 78.8,
+    "ageDays": 87,
+    "weekBucket": "W08",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 84.1
+      },
+      {
+        "hour": 1,
+        "utilPct": 85.5
+      },
+      {
+        "hour": 2,
+        "utilPct": 86.0
+      },
+      {
+        "hour": 3,
+        "utilPct": 85.5
+      },
+      {
+        "hour": 4,
+        "utilPct": 84.0
+      },
+      {
+        "hour": 5,
+        "utilPct": 82.2
+      },
+      {
+        "hour": 6,
+        "utilPct": 80.4
+      },
+      {
+        "hour": 7,
+        "utilPct": 79.2
+      },
+      {
+        "hour": 8,
+        "utilPct": 79.1
+      },
+      {
+        "hour": 9,
+        "utilPct": 79.9
+      },
+      {
+        "hour": 10,
+        "utilPct": 81.5
+      },
+      {
+        "hour": 11,
+        "utilPct": 83.4
+      }
+    ]
+  },
+  {
+    "id": "SHF-2080",
+    "plant": "Monterrey-Bay5",
+    "lineType": "CNC",
+    "plannedHours": 10,
+    "utilizationPct": 92.4,
+    "oeePct": 90.1,
+    "ageDays": 88,
+    "weekBucket": "W08",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 95.4
+      },
+      {
+        "hour": 1,
+        "utilPct": 95.9
+      },
+      {
+        "hour": 2,
+        "utilPct": 95.4
+      },
+      {
+        "hour": 3,
+        "utilPct": 93.9
+      },
+      {
+        "hour": 4,
+        "utilPct": 92.1
+      },
+      {
+        "hour": 5,
+        "utilPct": 90.3
+      },
+      {
+        "hour": 6,
+        "utilPct": 89.1
+      },
+      {
+        "hour": 7,
+        "utilPct": 89.0
+      },
+      {
+        "hour": 8,
+        "utilPct": 89.8
+      },
+      {
+        "hour": 9,
+        "utilPct": 91.4
+      },
+      {
+        "hour": 10,
+        "utilPct": 93.3
+      },
+      {
+        "hour": 11,
+        "utilPct": 94.9
+      }
+    ]
+  },
+  {
+    "id": "SHF-2081",
+    "plant": "Suzhou-Fab1",
+    "lineType": "SMT",
+    "plannedHours": 12,
+    "utilizationPct": 92.4,
+    "oeePct": 85.9,
+    "ageDays": 9,
+    "weekBucket": "W09",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 95.9
+      },
+      {
+        "hour": 1,
+        "utilPct": 95.4
+      },
+      {
+        "hour": 2,
+        "utilPct": 93.9
+      },
+      {
+        "hour": 3,
+        "utilPct": 92.1
+      },
+      {
+        "hour": 4,
+        "utilPct": 90.3
+      },
+      {
+        "hour": 5,
+        "utilPct": 89.1
+      },
+      {
+        "hour": 6,
+        "utilPct": 89.0
+      },
+      {
+        "hour": 7,
+        "utilPct": 89.8
+      },
+      {
+        "hour": 8,
+        "utilPct": 91.4
+      },
+      {
+        "hour": 9,
+        "utilPct": 93.3
+      },
+      {
+        "hour": 10,
+        "utilPct": 94.9
+      },
+      {
+        "hour": 11,
+        "utilPct": 95.8
+      }
+    ]
+  },
+  {
+    "id": "SHF-2082",
+    "plant": "Munich-Cell2",
+    "lineType": "SMT",
+    "plannedHours": 8,
+    "utilizationPct": 87.8,
+    "oeePct": 82.7,
+    "ageDays": 9,
+    "weekBucket": "W09",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 90.8
+      },
+      {
+        "hour": 1,
+        "utilPct": 89.3
+      },
+      {
+        "hour": 2,
+        "utilPct": 87.5
+      },
+      {
+        "hour": 3,
+        "utilPct": 85.7
+      },
+      {
+        "hour": 4,
+        "utilPct": 84.5
+      },
+      {
+        "hour": 5,
+        "utilPct": 84.4
+      },
+      {
+        "hour": 6,
+        "utilPct": 85.2
+      },
+      {
+        "hour": 7,
+        "utilPct": 86.8
+      },
+      {
+        "hour": 8,
+        "utilPct": 88.7
+      },
+      {
+        "hour": 9,
+        "utilPct": 90.3
+      },
+      {
+        "hour": 10,
+        "utilPct": 91.2
+      },
+      {
+        "hour": 11,
+        "utilPct": 91.1
+      }
+    ]
+  },
+  {
+    "id": "SHF-2083",
+    "plant": "Austin-Line3",
+    "lineType": "SMT",
+    "plannedHours": 10,
+    "utilizationPct": 72.4,
+    "oeePct": 68.7,
+    "ageDays": 10,
+    "weekBucket": "W09",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 73.9
+      },
+      {
+        "hour": 1,
+        "utilPct": 72.1
+      },
+      {
+        "hour": 2,
+        "utilPct": 70.3
+      },
+      {
+        "hour": 3,
+        "utilPct": 69.1
+      },
+      {
+        "hour": 4,
+        "utilPct": 69.0
+      },
+      {
+        "hour": 5,
+        "utilPct": 69.8
+      },
+      {
+        "hour": 6,
+        "utilPct": 71.4
+      },
+      {
+        "hour": 7,
+        "utilPct": 73.3
+      },
+      {
+        "hour": 8,
+        "utilPct": 74.9
+      },
+      {
+        "hour": 9,
+        "utilPct": 75.8
+      },
+      {
+        "hour": 10,
+        "utilPct": 75.7
+      },
+      {
+        "hour": 11,
+        "utilPct": 74.6
+      }
+    ]
+  },
+  {
+    "id": "SHF-2084",
+    "plant": "Osaka-Bay4",
+    "lineType": "SMT",
+    "plannedHours": 12,
+    "utilizationPct": 82.5,
+    "oeePct": 80.2,
+    "ageDays": 11,
+    "weekBucket": "W09",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 82.2
+      },
+      {
+        "hour": 1,
+        "utilPct": 80.4
+      },
+      {
+        "hour": 2,
+        "utilPct": 79.2
+      },
+      {
+        "hour": 3,
+        "utilPct": 79.1
+      },
+      {
+        "hour": 4,
+        "utilPct": 79.9
+      },
+      {
+        "hour": 5,
+        "utilPct": 81.5
+      },
+      {
+        "hour": 6,
+        "utilPct": 83.4
+      },
+      {
+        "hour": 7,
+        "utilPct": 85.0
+      },
+      {
+        "hour": 8,
+        "utilPct": 85.9
+      },
+      {
+        "hour": 9,
+        "utilPct": 85.8
+      },
+      {
+        "hour": 10,
+        "utilPct": 84.7
+      },
+      {
+        "hour": 11,
+        "utilPct": 83.0
+      }
+    ]
+  },
+  {
+    "id": "SHF-2085",
+    "plant": "Monterrey-Bay5",
+    "lineType": "SMT",
+    "plannedHours": 8,
+    "utilizationPct": 78.6,
+    "oeePct": 72.1,
+    "ageDays": 11,
+    "weekBucket": "W09",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 76.5
+      },
+      {
+        "hour": 1,
+        "utilPct": 75.3
+      },
+      {
+        "hour": 2,
+        "utilPct": 75.2
+      },
+      {
+        "hour": 3,
+        "utilPct": 76.0
+      },
+      {
+        "hour": 4,
+        "utilPct": 77.6
+      },
+      {
+        "hour": 5,
+        "utilPct": 79.5
+      },
+      {
+        "hour": 6,
+        "utilPct": 81.1
+      },
+      {
+        "hour": 7,
+        "utilPct": 82.0
+      },
+      {
+        "hour": 8,
+        "utilPct": 81.9
+      },
+      {
+        "hour": 9,
+        "utilPct": 80.8
+      },
+      {
+        "hour": 10,
+        "utilPct": 79.1
+      },
+      {
+        "hour": 11,
+        "utilPct": 77.2
+      }
+    ]
+  },
+  {
+    "id": "SHF-2086",
+    "plant": "Suzhou-Fab1",
+    "lineType": "Assembly",
+    "plannedHours": 10,
+    "utilizationPct": 87.8,
+    "oeePct": 82.7,
+    "ageDays": 12,
+    "weekBucket": "W09",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 84.5
+      },
+      {
+        "hour": 1,
+        "utilPct": 84.4
+      },
+      {
+        "hour": 2,
+        "utilPct": 85.2
+      },
+      {
+        "hour": 3,
+        "utilPct": 86.8
+      },
+      {
+        "hour": 4,
+        "utilPct": 88.7
+      },
+      {
+        "hour": 5,
+        "utilPct": 90.3
+      },
+      {
+        "hour": 6,
+        "utilPct": 91.2
+      },
+      {
+        "hour": 7,
+        "utilPct": 91.1
+      },
+      {
+        "hour": 8,
+        "utilPct": 90.0
+      },
+      {
+        "hour": 9,
+        "utilPct": 88.3
+      },
+      {
+        "hour": 10,
+        "utilPct": 86.4
+      },
+      {
+        "hour": 11,
+        "utilPct": 84.9
+      }
+    ]
+  },
+  {
+    "id": "SHF-2087",
+    "plant": "Munich-Cell2",
+    "lineType": "Assembly",
+    "plannedHours": 12,
+    "utilizationPct": 72.4,
+    "oeePct": 68.7,
+    "ageDays": 13,
+    "weekBucket": "W09",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 69.0
+      },
+      {
+        "hour": 1,
+        "utilPct": 69.8
+      },
+      {
+        "hour": 2,
+        "utilPct": 71.4
+      },
+      {
+        "hour": 3,
+        "utilPct": 73.3
+      },
+      {
+        "hour": 4,
+        "utilPct": 74.9
+      },
+      {
+        "hour": 5,
+        "utilPct": 75.8
+      },
+      {
+        "hour": 6,
+        "utilPct": 75.7
+      },
+      {
+        "hour": 7,
+        "utilPct": 74.6
+      },
+      {
+        "hour": 8,
+        "utilPct": 72.9
+      },
+      {
+        "hour": 9,
+        "utilPct": 71.0
+      },
+      {
+        "hour": 10,
+        "utilPct": 69.5
+      },
+      {
+        "hour": 11,
+        "utilPct": 68.9
+      }
+    ]
+  },
+  {
+    "id": "SHF-2088",
+    "plant": "Austin-Line3",
+    "lineType": "Assembly",
+    "plannedHours": 8,
+    "utilizationPct": 92.4,
+    "oeePct": 90.1,
+    "ageDays": 14,
+    "weekBucket": "W09",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 89.8
+      },
+      {
+        "hour": 1,
+        "utilPct": 91.4
+      },
+      {
+        "hour": 2,
+        "utilPct": 93.3
+      },
+      {
+        "hour": 3,
+        "utilPct": 94.9
+      },
+      {
+        "hour": 4,
+        "utilPct": 95.8
+      },
+      {
+        "hour": 5,
+        "utilPct": 95.7
+      },
+      {
+        "hour": 6,
+        "utilPct": 94.6
+      },
+      {
+        "hour": 7,
+        "utilPct": 92.9
+      },
+      {
+        "hour": 8,
+        "utilPct": 91.0
+      },
+      {
+        "hour": 9,
+        "utilPct": 89.5
+      },
+      {
+        "hour": 10,
+        "utilPct": 88.9
+      },
+      {
+        "hour": 11,
+        "utilPct": 89.3
+      }
+    ]
+  },
+  {
+    "id": "SHF-2089",
+    "plant": "Osaka-Bay4",
+    "lineType": "Assembly",
+    "plannedHours": 10,
+    "utilizationPct": 78.6,
+    "oeePct": 72.1,
+    "ageDays": 14,
+    "weekBucket": "W09",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 77.6
+      },
+      {
+        "hour": 1,
+        "utilPct": 79.5
+      },
+      {
+        "hour": 2,
+        "utilPct": 81.1
+      },
+      {
+        "hour": 3,
+        "utilPct": 82.0
+      },
+      {
+        "hour": 4,
+        "utilPct": 81.9
+      },
+      {
+        "hour": 5,
+        "utilPct": 80.8
+      },
+      {
+        "hour": 6,
+        "utilPct": 79.1
+      },
+      {
+        "hour": 7,
+        "utilPct": 77.2
+      },
+      {
+        "hour": 8,
+        "utilPct": 75.7
+      },
+      {
+        "hour": 9,
+        "utilPct": 75.1
+      },
+      {
+        "hour": 10,
+        "utilPct": 75.5
+      },
+      {
+        "hour": 11,
+        "utilPct": 76.8
+      }
+    ]
+  },
+  {
+    "id": "SHF-2090",
+    "plant": "Monterrey-Bay5",
+    "lineType": "Assembly",
+    "plannedHours": 12,
+    "utilizationPct": 87.8,
+    "oeePct": 82.7,
+    "ageDays": 15,
+    "weekBucket": "W09",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 88.7
+      },
+      {
+        "hour": 1,
+        "utilPct": 90.3
+      },
+      {
+        "hour": 2,
+        "utilPct": 91.2
+      },
+      {
+        "hour": 3,
+        "utilPct": 91.1
+      },
+      {
+        "hour": 4,
+        "utilPct": 90.0
+      },
+      {
+        "hour": 5,
+        "utilPct": 88.3
+      },
+      {
+        "hour": 6,
+        "utilPct": 86.4
+      },
+      {
+        "hour": 7,
+        "utilPct": 84.9
+      },
+      {
+        "hour": 8,
+        "utilPct": 84.3
+      },
+      {
+        "hour": 9,
+        "utilPct": 84.7
+      },
+      {
+        "hour": 10,
+        "utilPct": 86.0
+      },
+      {
+        "hour": 11,
+        "utilPct": 87.9
+      }
+    ]
+  },
+  {
+    "id": "SHF-2091",
+    "plant": "Suzhou-Fab1",
+    "lineType": "CNC",
+    "plannedHours": 8,
+    "utilizationPct": 72.4,
+    "oeePct": 68.7,
+    "ageDays": 16,
+    "weekBucket": "W10",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 74.9
+      },
+      {
+        "hour": 1,
+        "utilPct": 75.8
+      },
+      {
+        "hour": 2,
+        "utilPct": 75.7
+      },
+      {
+        "hour": 3,
+        "utilPct": 74.6
+      },
+      {
+        "hour": 4,
+        "utilPct": 72.9
+      },
+      {
+        "hour": 5,
+        "utilPct": 71.0
+      },
+      {
+        "hour": 6,
+        "utilPct": 69.5
+      },
+      {
+        "hour": 7,
+        "utilPct": 68.9
+      },
+      {
+        "hour": 8,
+        "utilPct": 69.3
+      },
+      {
+        "hour": 9,
+        "utilPct": 70.6
+      },
+      {
+        "hour": 10,
+        "utilPct": 72.5
+      },
+      {
+        "hour": 11,
+        "utilPct": 74.3
+      }
+    ]
+  },
+  {
+    "id": "SHF-2092",
+    "plant": "Munich-Cell2",
+    "lineType": "CNC",
+    "plannedHours": 10,
+    "utilizationPct": 82.5,
+    "oeePct": 80.2,
+    "ageDays": 16,
+    "weekBucket": "W10",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 85.9
+      },
+      {
+        "hour": 1,
+        "utilPct": 85.8
+      },
+      {
+        "hour": 2,
+        "utilPct": 84.7
+      },
+      {
+        "hour": 3,
+        "utilPct": 83.0
+      },
+      {
+        "hour": 4,
+        "utilPct": 81.1
+      },
+      {
+        "hour": 5,
+        "utilPct": 79.6
+      },
+      {
+        "hour": 6,
+        "utilPct": 79.0
+      },
+      {
+        "hour": 7,
+        "utilPct": 79.4
+      },
+      {
+        "hour": 8,
+        "utilPct": 80.7
+      },
+      {
+        "hour": 9,
+        "utilPct": 82.6
+      },
+      {
+        "hour": 10,
+        "utilPct": 84.4
+      },
+      {
+        "hour": 11,
+        "utilPct": 85.7
+      }
+    ]
+  },
+  {
+    "id": "SHF-2093",
+    "plant": "Austin-Line3",
+    "lineType": "CNC",
+    "plannedHours": 12,
+    "utilizationPct": 92.4,
+    "oeePct": 85.9,
+    "ageDays": 17,
+    "weekBucket": "W10",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 95.7
+      },
+      {
+        "hour": 1,
+        "utilPct": 94.6
+      },
+      {
+        "hour": 2,
+        "utilPct": 92.9
+      },
+      {
+        "hour": 3,
+        "utilPct": 91.0
+      },
+      {
+        "hour": 4,
+        "utilPct": 89.5
+      },
+      {
+        "hour": 5,
+        "utilPct": 88.9
+      },
+      {
+        "hour": 6,
+        "utilPct": 89.3
+      },
+      {
+        "hour": 7,
+        "utilPct": 90.6
+      },
+      {
+        "hour": 8,
+        "utilPct": 92.5
+      },
+      {
+        "hour": 9,
+        "utilPct": 94.3
+      },
+      {
+        "hour": 10,
+        "utilPct": 95.6
+      },
+      {
+        "hour": 11,
+        "utilPct": 95.9
+      }
+    ]
+  },
+  {
+    "id": "SHF-2094",
+    "plant": "Osaka-Bay4",
+    "lineType": "CNC",
+    "plannedHours": 8,
+    "utilizationPct": 87.8,
+    "oeePct": 82.7,
+    "ageDays": 18,
+    "weekBucket": "W10",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 90.0
+      },
+      {
+        "hour": 1,
+        "utilPct": 88.3
+      },
+      {
+        "hour": 2,
+        "utilPct": 86.4
+      },
+      {
+        "hour": 3,
+        "utilPct": 84.9
+      },
+      {
+        "hour": 4,
+        "utilPct": 84.3
+      },
+      {
+        "hour": 5,
+        "utilPct": 84.7
+      },
+      {
+        "hour": 6,
+        "utilPct": 86.0
+      },
+      {
+        "hour": 7,
+        "utilPct": 87.9
+      },
+      {
+        "hour": 8,
+        "utilPct": 89.7
+      },
+      {
+        "hour": 9,
+        "utilPct": 91.0
+      },
+      {
+        "hour": 10,
+        "utilPct": 91.3
+      },
+      {
+        "hour": 11,
+        "utilPct": 90.6
+      }
+    ]
+  },
+  {
+    "id": "SHF-2095",
+    "plant": "Monterrey-Bay5",
+    "lineType": "CNC",
+    "plannedHours": 10,
+    "utilizationPct": 72.4,
+    "oeePct": 68.7,
+    "ageDays": 19,
+    "weekBucket": "W10",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 72.9
+      },
+      {
+        "hour": 1,
+        "utilPct": 71.0
+      },
+      {
+        "hour": 2,
+        "utilPct": 69.5
+      },
+      {
+        "hour": 3,
+        "utilPct": 68.9
+      },
+      {
+        "hour": 4,
+        "utilPct": 69.3
+      },
+      {
+        "hour": 5,
+        "utilPct": 70.6
+      },
+      {
+        "hour": 6,
+        "utilPct": 72.5
+      },
+      {
+        "hour": 7,
+        "utilPct": 74.3
+      },
+      {
+        "hour": 8,
+        "utilPct": 75.6
+      },
+      {
+        "hour": 9,
+        "utilPct": 75.9
+      },
+      {
+        "hour": 10,
+        "utilPct": 75.2
+      },
+      {
+        "hour": 11,
+        "utilPct": 73.7
+      }
+    ]
+  },
+  {
+    "id": "SHF-2096",
+    "plant": "Suzhou-Fab1",
+    "lineType": "SMT",
+    "plannedHours": 12,
+    "utilizationPct": 82.5,
+    "oeePct": 80.2,
+    "ageDays": 19,
+    "weekBucket": "W10",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 81.1
+      },
+      {
+        "hour": 1,
+        "utilPct": 79.6
+      },
+      {
+        "hour": 2,
+        "utilPct": 79.0
+      },
+      {
+        "hour": 3,
+        "utilPct": 79.4
+      },
+      {
+        "hour": 4,
+        "utilPct": 80.7
+      },
+      {
+        "hour": 5,
+        "utilPct": 82.6
+      },
+      {
+        "hour": 6,
+        "utilPct": 84.4
+      },
+      {
+        "hour": 7,
+        "utilPct": 85.7
+      },
+      {
+        "hour": 8,
+        "utilPct": 86.0
+      },
+      {
+        "hour": 9,
+        "utilPct": 85.3
+      },
+      {
+        "hour": 10,
+        "utilPct": 83.8
+      },
+      {
+        "hour": 11,
+        "utilPct": 81.9
+      }
+    ]
+  },
+  {
+    "id": "SHF-2097",
+    "plant": "Munich-Cell2",
+    "lineType": "SMT",
+    "plannedHours": 8,
+    "utilizationPct": 78.6,
+    "oeePct": 72.1,
+    "ageDays": 20,
+    "weekBucket": "W10",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 75.7
+      },
+      {
+        "hour": 1,
+        "utilPct": 75.1
+      },
+      {
+        "hour": 2,
+        "utilPct": 75.5
+      },
+      {
+        "hour": 3,
+        "utilPct": 76.8
+      },
+      {
+        "hour": 4,
+        "utilPct": 78.7
+      },
+      {
+        "hour": 5,
+        "utilPct": 80.5
+      },
+      {
+        "hour": 6,
+        "utilPct": 81.8
+      },
+      {
+        "hour": 7,
+        "utilPct": 82.1
+      },
+      {
+        "hour": 8,
+        "utilPct": 81.4
+      },
+      {
+        "hour": 9,
+        "utilPct": 79.9
+      },
+      {
+        "hour": 10,
+        "utilPct": 78.0
+      },
+      {
+        "hour": 11,
+        "utilPct": 76.3
+      }
+    ]
+  },
+  {
+    "id": "SHF-2098",
+    "plant": "Austin-Line3",
+    "lineType": "SMT",
+    "plannedHours": 10,
+    "utilizationPct": 87.8,
+    "oeePct": 82.7,
+    "ageDays": 21,
+    "weekBucket": "W10",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 84.3
+      },
+      {
+        "hour": 1,
+        "utilPct": 84.7
+      },
+      {
+        "hour": 2,
+        "utilPct": 86.0
+      },
+      {
+        "hour": 3,
+        "utilPct": 87.9
+      },
+      {
+        "hour": 4,
+        "utilPct": 89.7
+      },
+      {
+        "hour": 5,
+        "utilPct": 91.0
+      },
+      {
+        "hour": 6,
+        "utilPct": 91.3
+      },
+      {
+        "hour": 7,
+        "utilPct": 90.6
+      },
+      {
+        "hour": 8,
+        "utilPct": 89.1
+      },
+      {
+        "hour": 9,
+        "utilPct": 87.2
+      },
+      {
+        "hour": 10,
+        "utilPct": 85.5
+      },
+      {
+        "hour": 11,
+        "utilPct": 84.4
+      }
+    ]
+  },
+  {
+    "id": "SHF-2099",
+    "plant": "Osaka-Bay4",
+    "lineType": "SMT",
+    "plannedHours": 12,
+    "utilizationPct": 72.4,
+    "oeePct": 68.7,
+    "ageDays": 22,
+    "weekBucket": "W10",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 69.3
+      },
+      {
+        "hour": 1,
+        "utilPct": 70.6
+      },
+      {
+        "hour": 2,
+        "utilPct": 72.5
+      },
+      {
+        "hour": 3,
+        "utilPct": 74.3
+      },
+      {
+        "hour": 4,
+        "utilPct": 75.6
+      },
+      {
+        "hour": 5,
+        "utilPct": 75.9
+      },
+      {
+        "hour": 6,
+        "utilPct": 75.2
+      },
+      {
+        "hour": 7,
+        "utilPct": 73.7
+      },
+      {
+        "hour": 8,
+        "utilPct": 71.8
+      },
+      {
+        "hour": 9,
+        "utilPct": 70.1
+      },
+      {
+        "hour": 10,
+        "utilPct": 69.0
+      },
+      {
+        "hour": 11,
+        "utilPct": 69.0
+      }
+    ]
+  },
+  {
+    "id": "SHF-2100",
+    "plant": "Monterrey-Bay5",
+    "lineType": "SMT",
+    "plannedHours": 8,
+    "utilizationPct": 92.4,
+    "oeePct": 90.1,
+    "ageDays": 22,
+    "weekBucket": "W10",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 90.6
+      },
+      {
+        "hour": 1,
+        "utilPct": 92.5
+      },
+      {
+        "hour": 2,
+        "utilPct": 94.3
+      },
+      {
+        "hour": 3,
+        "utilPct": 95.6
+      },
+      {
+        "hour": 4,
+        "utilPct": 95.9
+      },
+      {
+        "hour": 5,
+        "utilPct": 95.2
+      },
+      {
+        "hour": 6,
+        "utilPct": 93.7
+      },
+      {
+        "hour": 7,
+        "utilPct": 91.8
+      },
+      {
+        "hour": 8,
+        "utilPct": 90.1
+      },
+      {
+        "hour": 9,
+        "utilPct": 89.0
+      },
+      {
+        "hour": 10,
+        "utilPct": 89.0
+      },
+      {
+        "hour": 11,
+        "utilPct": 90.0
+      }
+    ]
+  },
+  {
+    "id": "SHF-2101",
+    "plant": "Suzhou-Fab1",
+    "lineType": "Assembly",
+    "plannedHours": 10,
+    "utilizationPct": 92.4,
+    "oeePct": 85.9,
+    "ageDays": 23,
+    "weekBucket": "W11",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 92.5
+      },
+      {
+        "hour": 1,
+        "utilPct": 94.3
+      },
+      {
+        "hour": 2,
+        "utilPct": 95.6
+      },
+      {
+        "hour": 3,
+        "utilPct": 95.9
+      },
+      {
+        "hour": 4,
+        "utilPct": 95.2
+      },
+      {
+        "hour": 5,
+        "utilPct": 93.7
+      },
+      {
+        "hour": 6,
+        "utilPct": 91.8
+      },
+      {
+        "hour": 7,
+        "utilPct": 90.1
+      },
+      {
+        "hour": 8,
+        "utilPct": 89.0
+      },
+      {
+        "hour": 9,
+        "utilPct": 89.0
+      },
+      {
+        "hour": 10,
+        "utilPct": 90.0
+      },
+      {
+        "hour": 11,
+        "utilPct": 91.7
+      }
+    ]
+  },
+  {
+    "id": "SHF-2102",
+    "plant": "Munich-Cell2",
+    "lineType": "Assembly",
+    "plannedHours": 12,
+    "utilizationPct": 78.6,
+    "oeePct": 73.5,
+    "ageDays": 24,
+    "weekBucket": "W11",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 80.5
+      },
+      {
+        "hour": 1,
+        "utilPct": 81.8
+      },
+      {
+        "hour": 2,
+        "utilPct": 82.1
+      },
+      {
+        "hour": 3,
+        "utilPct": 81.4
+      },
+      {
+        "hour": 4,
+        "utilPct": 79.9
+      },
+      {
+        "hour": 5,
+        "utilPct": 78.0
+      },
+      {
+        "hour": 6,
+        "utilPct": 76.3
+      },
+      {
+        "hour": 7,
+        "utilPct": 75.2
+      },
+      {
+        "hour": 8,
+        "utilPct": 75.2
+      },
+      {
+        "hour": 9,
+        "utilPct": 76.2
+      },
+      {
+        "hour": 10,
+        "utilPct": 77.9
+      },
+      {
+        "hour": 11,
+        "utilPct": 79.8
+      }
+    ]
+  },
+  {
+    "id": "SHF-2103",
+    "plant": "Austin-Line3",
+    "lineType": "Assembly",
+    "plannedHours": 8,
+    "utilizationPct": 72.4,
+    "oeePct": 68.7,
+    "ageDays": 24,
+    "weekBucket": "W11",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 75.6
+      },
+      {
+        "hour": 1,
+        "utilPct": 75.9
+      },
+      {
+        "hour": 2,
+        "utilPct": 75.2
+      },
+      {
+        "hour": 3,
+        "utilPct": 73.7
+      },
+      {
+        "hour": 4,
+        "utilPct": 71.8
+      },
+      {
+        "hour": 5,
+        "utilPct": 70.1
+      },
+      {
+        "hour": 6,
+        "utilPct": 69.0
+      },
+      {
+        "hour": 7,
+        "utilPct": 69.0
+      },
+      {
+        "hour": 8,
+        "utilPct": 70.0
+      },
+      {
+        "hour": 9,
+        "utilPct": 71.7
+      },
+      {
+        "hour": 10,
+        "utilPct": 73.6
+      },
+      {
+        "hour": 11,
+        "utilPct": 75.1
+      }
+    ]
+  },
+  {
+    "id": "SHF-2104",
+    "plant": "Osaka-Bay4",
+    "lineType": "Assembly",
+    "plannedHours": 10,
+    "utilizationPct": 82.5,
+    "oeePct": 80.2,
+    "ageDays": 25,
+    "weekBucket": "W11",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 86.0
+      },
+      {
+        "hour": 1,
+        "utilPct": 85.3
+      },
+      {
+        "hour": 2,
+        "utilPct": 83.8
+      },
+      {
+        "hour": 3,
+        "utilPct": 81.9
+      },
+      {
+        "hour": 4,
+        "utilPct": 80.2
+      },
+      {
+        "hour": 5,
+        "utilPct": 79.1
+      },
+      {
+        "hour": 6,
+        "utilPct": 79.1
+      },
+      {
+        "hour": 7,
+        "utilPct": 80.1
+      },
+      {
+        "hour": 8,
+        "utilPct": 81.8
+      },
+      {
+        "hour": 9,
+        "utilPct": 83.7
+      },
+      {
+        "hour": 10,
+        "utilPct": 85.2
+      },
+      {
+        "hour": 11,
+        "utilPct": 86.0
+      }
+    ]
+  },
+  {
+    "id": "SHF-2105",
+    "plant": "Monterrey-Bay5",
+    "lineType": "Assembly",
+    "plannedHours": 12,
+    "utilizationPct": 92.4,
+    "oeePct": 85.9,
+    "ageDays": 26,
+    "weekBucket": "W11",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 95.2
+      },
+      {
+        "hour": 1,
+        "utilPct": 93.7
+      },
+      {
+        "hour": 2,
+        "utilPct": 91.8
+      },
+      {
+        "hour": 3,
+        "utilPct": 90.1
+      },
+      {
+        "hour": 4,
+        "utilPct": 89.0
+      },
+      {
+        "hour": 5,
+        "utilPct": 89.0
+      },
+      {
+        "hour": 6,
+        "utilPct": 90.0
+      },
+      {
+        "hour": 7,
+        "utilPct": 91.7
+      },
+      {
+        "hour": 8,
+        "utilPct": 93.6
+      },
+      {
+        "hour": 9,
+        "utilPct": 95.1
+      },
+      {
+        "hour": 10,
+        "utilPct": 95.9
+      },
+      {
+        "hour": 11,
+        "utilPct": 95.6
+      }
+    ]
+  },
+  {
+    "id": "SHF-2106",
+    "plant": "Suzhou-Fab1",
+    "lineType": "CNC",
+    "plannedHours": 8,
+    "utilizationPct": 87.8,
+    "oeePct": 82.7,
+    "ageDays": 27,
+    "weekBucket": "W11",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 89.1
+      },
+      {
+        "hour": 1,
+        "utilPct": 87.2
+      },
+      {
+        "hour": 2,
+        "utilPct": 85.5
+      },
+      {
+        "hour": 3,
+        "utilPct": 84.4
+      },
+      {
+        "hour": 4,
+        "utilPct": 84.4
+      },
+      {
+        "hour": 5,
+        "utilPct": 85.4
+      },
+      {
+        "hour": 6,
+        "utilPct": 87.1
+      },
+      {
+        "hour": 7,
+        "utilPct": 89.0
+      },
+      {
+        "hour": 8,
+        "utilPct": 90.5
+      },
+      {
+        "hour": 9,
+        "utilPct": 91.3
+      },
+      {
+        "hour": 10,
+        "utilPct": 91.0
+      },
+      {
+        "hour": 11,
+        "utilPct": 89.8
+      }
+    ]
+  },
+  {
+    "id": "SHF-2107",
+    "plant": "Munich-Cell2",
+    "lineType": "CNC",
+    "plannedHours": 10,
+    "utilizationPct": 72.4,
+    "oeePct": 68.7,
+    "ageDays": 27,
+    "weekBucket": "W11",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 71.8
+      },
+      {
+        "hour": 1,
+        "utilPct": 70.1
+      },
+      {
+        "hour": 2,
+        "utilPct": 69.0
+      },
+      {
+        "hour": 3,
+        "utilPct": 69.0
+      },
+      {
+        "hour": 4,
+        "utilPct": 70.0
+      },
+      {
+        "hour": 5,
+        "utilPct": 71.7
+      },
+      {
+        "hour": 6,
+        "utilPct": 73.6
+      },
+      {
+        "hour": 7,
+        "utilPct": 75.1
+      },
+      {
+        "hour": 8,
+        "utilPct": 75.9
+      },
+      {
+        "hour": 9,
+        "utilPct": 75.6
+      },
+      {
+        "hour": 10,
+        "utilPct": 74.4
+      },
+      {
+        "hour": 11,
+        "utilPct": 72.6
+      }
+    ]
+  },
+  {
+    "id": "SHF-2108",
+    "plant": "Austin-Line3",
+    "lineType": "CNC",
+    "plannedHours": 12,
+    "utilizationPct": 82.5,
+    "oeePct": 80.2,
+    "ageDays": 28,
+    "weekBucket": "W11",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 80.2
+      },
+      {
+        "hour": 1,
+        "utilPct": 79.1
+      },
+      {
+        "hour": 2,
+        "utilPct": 79.1
+      },
+      {
+        "hour": 3,
+        "utilPct": 80.1
+      },
+      {
+        "hour": 4,
+        "utilPct": 81.8
+      },
+      {
+        "hour": 5,
+        "utilPct": 83.7
+      },
+      {
+        "hour": 6,
+        "utilPct": 85.2
+      },
+      {
+        "hour": 7,
+        "utilPct": 86.0
+      },
+      {
+        "hour": 8,
+        "utilPct": 85.7
+      },
+      {
+        "hour": 9,
+        "utilPct": 84.5
+      },
+      {
+        "hour": 10,
+        "utilPct": 82.7
+      },
+      {
+        "hour": 11,
+        "utilPct": 80.8
+      }
+    ]
+  },
+  {
+    "id": "SHF-2109",
+    "plant": "Osaka-Bay4",
+    "lineType": "CNC",
+    "plannedHours": 8,
+    "utilizationPct": 78.6,
+    "oeePct": 72.1,
+    "ageDays": 29,
+    "weekBucket": "W11",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 75.2
+      },
+      {
+        "hour": 1,
+        "utilPct": 75.2
+      },
+      {
+        "hour": 2,
+        "utilPct": 76.2
+      },
+      {
+        "hour": 3,
+        "utilPct": 77.9
+      },
+      {
+        "hour": 4,
+        "utilPct": 79.8
+      },
+      {
+        "hour": 5,
+        "utilPct": 81.3
+      },
+      {
+        "hour": 6,
+        "utilPct": 82.1
+      },
+      {
+        "hour": 7,
+        "utilPct": 81.8
+      },
+      {
+        "hour": 8,
+        "utilPct": 80.6
+      },
+      {
+        "hour": 9,
+        "utilPct": 78.8
+      },
+      {
+        "hour": 10,
+        "utilPct": 76.9
+      },
+      {
+        "hour": 11,
+        "utilPct": 75.6
+      }
+    ]
+  },
+  {
+    "id": "SHF-2110",
+    "plant": "Monterrey-Bay5",
+    "lineType": "CNC",
+    "plannedHours": 10,
+    "utilizationPct": 87.8,
+    "oeePct": 82.7,
+    "ageDays": 30,
+    "weekBucket": "W11",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 84.4
+      },
+      {
+        "hour": 1,
+        "utilPct": 85.4
+      },
+      {
+        "hour": 2,
+        "utilPct": 87.1
+      },
+      {
+        "hour": 3,
+        "utilPct": 89.0
+      },
+      {
+        "hour": 4,
+        "utilPct": 90.5
+      },
+      {
+        "hour": 5,
+        "utilPct": 91.3
+      },
+      {
+        "hour": 6,
+        "utilPct": 91.0
+      },
+      {
+        "hour": 7,
+        "utilPct": 89.8
+      },
+      {
+        "hour": 8,
+        "utilPct": 88.0
+      },
+      {
+        "hour": 9,
+        "utilPct": 86.1
+      },
+      {
+        "hour": 10,
+        "utilPct": 84.8
+      },
+      {
+        "hour": 11,
+        "utilPct": 84.3
+      }
+    ]
+  },
+  {
+    "id": "SHF-2111",
+    "plant": "Suzhou-Fab1",
+    "lineType": "SMT",
+    "plannedHours": 12,
+    "utilizationPct": 87.8,
+    "oeePct": 84.1,
+    "ageDays": 1,
+    "weekBucket": "W12",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 85.4
+      },
+      {
+        "hour": 1,
+        "utilPct": 87.1
+      },
+      {
+        "hour": 2,
+        "utilPct": 89.0
+      },
+      {
+        "hour": 3,
+        "utilPct": 90.5
+      },
+      {
+        "hour": 4,
+        "utilPct": 91.3
+      },
+      {
+        "hour": 5,
+        "utilPct": 91.0
+      },
+      {
+        "hour": 6,
+        "utilPct": 89.8
+      },
+      {
+        "hour": 7,
+        "utilPct": 88.0
+      },
+      {
+        "hour": 8,
+        "utilPct": 86.1
+      },
+      {
+        "hour": 9,
+        "utilPct": 84.8
+      },
+      {
+        "hour": 10,
+        "utilPct": 84.3
+      },
+      {
+        "hour": 11,
+        "utilPct": 84.9
+      }
+    ]
+  },
+  {
+    "id": "SHF-2112",
+    "plant": "Munich-Cell2",
+    "lineType": "SMT",
+    "plannedHours": 8,
+    "utilizationPct": 82.5,
+    "oeePct": 80.2,
+    "ageDays": 2,
+    "weekBucket": "W12",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 81.8
+      },
+      {
+        "hour": 1,
+        "utilPct": 83.7
+      },
+      {
+        "hour": 2,
+        "utilPct": 85.2
+      },
+      {
+        "hour": 3,
+        "utilPct": 86.0
+      },
+      {
+        "hour": 4,
+        "utilPct": 85.7
+      },
+      {
+        "hour": 5,
+        "utilPct": 84.5
+      },
+      {
+        "hour": 6,
+        "utilPct": 82.7
+      },
+      {
+        "hour": 7,
+        "utilPct": 80.8
+      },
+      {
+        "hour": 8,
+        "utilPct": 79.5
+      },
+      {
+        "hour": 9,
+        "utilPct": 79.0
+      },
+      {
+        "hour": 10,
+        "utilPct": 79.6
+      },
+      {
+        "hour": 11,
+        "utilPct": 81.0
+      }
+    ]
+  },
+  {
+    "id": "SHF-2113",
+    "plant": "Austin-Line3",
+    "lineType": "SMT",
+    "plannedHours": 10,
+    "utilizationPct": 92.4,
+    "oeePct": 85.9,
+    "ageDays": 3,
+    "weekBucket": "W12",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 93.6
+      },
+      {
+        "hour": 1,
+        "utilPct": 95.1
+      },
+      {
+        "hour": 2,
+        "utilPct": 95.9
+      },
+      {
+        "hour": 3,
+        "utilPct": 95.6
+      },
+      {
+        "hour": 4,
+        "utilPct": 94.4
+      },
+      {
+        "hour": 5,
+        "utilPct": 92.6
+      },
+      {
+        "hour": 6,
+        "utilPct": 90.7
+      },
+      {
+        "hour": 7,
+        "utilPct": 89.4
+      },
+      {
+        "hour": 8,
+        "utilPct": 88.9
+      },
+      {
+        "hour": 9,
+        "utilPct": 89.5
+      },
+      {
+        "hour": 10,
+        "utilPct": 90.9
+      },
+      {
+        "hour": 11,
+        "utilPct": 92.8
+      }
+    ]
+  },
+  {
+    "id": "SHF-2114",
+    "plant": "Osaka-Bay4",
+    "lineType": "SMT",
+    "plannedHours": 12,
+    "utilizationPct": 78.6,
+    "oeePct": 73.5,
+    "ageDays": 4,
+    "weekBucket": "W12",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 81.3
+      },
+      {
+        "hour": 1,
+        "utilPct": 82.1
+      },
+      {
+        "hour": 2,
+        "utilPct": 81.8
+      },
+      {
+        "hour": 3,
+        "utilPct": 80.6
+      },
+      {
+        "hour": 4,
+        "utilPct": 78.8
+      },
+      {
+        "hour": 5,
+        "utilPct": 76.9
+      },
+      {
+        "hour": 6,
+        "utilPct": 75.6
+      },
+      {
+        "hour": 7,
+        "utilPct": 75.1
+      },
+      {
+        "hour": 8,
+        "utilPct": 75.7
+      },
+      {
+        "hour": 9,
+        "utilPct": 77.1
+      },
+      {
+        "hour": 10,
+        "utilPct": 79.0
+      },
+      {
+        "hour": 11,
+        "utilPct": 80.7
+      }
+    ]
+  },
+  {
+    "id": "SHF-2115",
+    "plant": "Monterrey-Bay5",
+    "lineType": "SMT",
+    "plannedHours": 8,
+    "utilizationPct": 72.4,
+    "oeePct": 68.7,
+    "ageDays": 5,
+    "weekBucket": "W12",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 75.9
+      },
+      {
+        "hour": 1,
+        "utilPct": 75.6
+      },
+      {
+        "hour": 2,
+        "utilPct": 74.4
+      },
+      {
+        "hour": 3,
+        "utilPct": 72.6
+      },
+      {
+        "hour": 4,
+        "utilPct": 70.7
+      },
+      {
+        "hour": 5,
+        "utilPct": 69.4
+      },
+      {
+        "hour": 6,
+        "utilPct": 68.9
+      },
+      {
+        "hour": 7,
+        "utilPct": 69.5
+      },
+      {
+        "hour": 8,
+        "utilPct": 70.9
+      },
+      {
+        "hour": 9,
+        "utilPct": 72.8
+      },
+      {
+        "hour": 10,
+        "utilPct": 74.5
+      },
+      {
+        "hour": 11,
+        "utilPct": 75.7
+      }
+    ]
+  },
+  {
+    "id": "SHF-2116",
+    "plant": "Suzhou-Fab1",
+    "lineType": "Assembly",
+    "plannedHours": 10,
+    "utilizationPct": 82.5,
+    "oeePct": 80.2,
+    "ageDays": 6,
+    "weekBucket": "W12",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 85.7
+      },
+      {
+        "hour": 1,
+        "utilPct": 84.5
+      },
+      {
+        "hour": 2,
+        "utilPct": 82.7
+      },
+      {
+        "hour": 3,
+        "utilPct": 80.8
+      },
+      {
+        "hour": 4,
+        "utilPct": 79.5
+      },
+      {
+        "hour": 5,
+        "utilPct": 79.0
+      },
+      {
+        "hour": 6,
+        "utilPct": 79.6
+      },
+      {
+        "hour": 7,
+        "utilPct": 81.0
+      },
+      {
+        "hour": 8,
+        "utilPct": 82.9
+      },
+      {
+        "hour": 9,
+        "utilPct": 84.6
+      },
+      {
+        "hour": 10,
+        "utilPct": 85.8
+      },
+      {
+        "hour": 11,
+        "utilPct": 85.9
+      }
+    ]
+  },
+  {
+    "id": "SHF-2117",
+    "plant": "Munich-Cell2",
+    "lineType": "Assembly",
+    "plannedHours": 12,
+    "utilizationPct": 92.4,
+    "oeePct": 85.9,
+    "ageDays": 7,
+    "weekBucket": "W12",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 94.4
+      },
+      {
+        "hour": 1,
+        "utilPct": 92.6
+      },
+      {
+        "hour": 2,
+        "utilPct": 90.7
+      },
+      {
+        "hour": 3,
+        "utilPct": 89.4
+      },
+      {
+        "hour": 4,
+        "utilPct": 88.9
+      },
+      {
+        "hour": 5,
+        "utilPct": 89.5
+      },
+      {
+        "hour": 6,
+        "utilPct": 90.9
+      },
+      {
+        "hour": 7,
+        "utilPct": 92.8
+      },
+      {
+        "hour": 8,
+        "utilPct": 94.5
+      },
+      {
+        "hour": 9,
+        "utilPct": 95.7
+      },
+      {
+        "hour": 10,
+        "utilPct": 95.8
+      },
+      {
+        "hour": 11,
+        "utilPct": 95.0
+      }
+    ]
+  },
+  {
+    "id": "SHF-2118",
+    "plant": "Austin-Line3",
+    "lineType": "Assembly",
+    "plannedHours": 8,
+    "utilizationPct": 87.8,
+    "oeePct": 82.7,
+    "ageDays": 1,
+    "weekBucket": "W12",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 88.0
+      },
+      {
+        "hour": 1,
+        "utilPct": 86.1
+      },
+      {
+        "hour": 2,
+        "utilPct": 84.8
+      },
+      {
+        "hour": 3,
+        "utilPct": 84.3
+      },
+      {
+        "hour": 4,
+        "utilPct": 84.9
+      },
+      {
+        "hour": 5,
+        "utilPct": 86.3
+      },
+      {
+        "hour": 6,
+        "utilPct": 88.2
+      },
+      {
+        "hour": 7,
+        "utilPct": 89.9
+      },
+      {
+        "hour": 8,
+        "utilPct": 91.1
+      },
+      {
+        "hour": 9,
+        "utilPct": 91.2
+      },
+      {
+        "hour": 10,
+        "utilPct": 90.4
+      },
+      {
+        "hour": 11,
+        "utilPct": 88.8
+      }
+    ]
+  },
+  {
+    "id": "SHF-2119",
+    "plant": "Osaka-Bay4",
+    "lineType": "Assembly",
+    "plannedHours": 10,
+    "utilizationPct": 72.4,
+    "oeePct": 68.7,
+    "ageDays": 2,
+    "weekBucket": "W12",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 70.7
+      },
+      {
+        "hour": 1,
+        "utilPct": 69.4
+      },
+      {
+        "hour": 2,
+        "utilPct": 68.9
+      },
+      {
+        "hour": 3,
+        "utilPct": 69.5
+      },
+      {
+        "hour": 4,
+        "utilPct": 70.9
+      },
+      {
+        "hour": 5,
+        "utilPct": 72.8
+      },
+      {
+        "hour": 6,
+        "utilPct": 74.5
+      },
+      {
+        "hour": 7,
+        "utilPct": 75.7
+      },
+      {
+        "hour": 8,
+        "utilPct": 75.8
+      },
+      {
+        "hour": 9,
+        "utilPct": 75.0
+      },
+      {
+        "hour": 10,
+        "utilPct": 73.4
+      },
+      {
+        "hour": 11,
+        "utilPct": 71.5
+      }
+    ]
+  },
+  {
+    "id": "SHF-2120",
+    "plant": "Monterrey-Bay5",
+    "lineType": "Assembly",
+    "plannedHours": 12,
+    "utilizationPct": 82.5,
+    "oeePct": 80.2,
+    "ageDays": 3,
+    "weekBucket": "W12",
+    "balanceStatus": "Open",
+    "series": [
+      {
+        "hour": 0,
+        "utilPct": 79.5
+      },
+      {
+        "hour": 1,
+        "utilPct": 79.0
+      },
+      {
+        "hour": 2,
+        "utilPct": 79.6
+      },
+      {
+        "hour": 3,
+        "utilPct": 81.0
+      },
+      {
+        "hour": 4,
+        "utilPct": 82.9
+      },
+      {
+        "hour": 5,
+        "utilPct": 84.6
+      },
+      {
+        "hour": 6,
+        "utilPct": 85.8
+      },
+      {
+        "hour": 7,
+        "utilPct": 85.9
+      },
+      {
+        "hour": 8,
+        "utilPct": 85.1
+      },
+      {
+        "hour": 9,
+        "utilPct": 83.5
+      },
+      {
+        "hour": 10,
+        "utilPct": 81.6
+      },
+      {
+        "hour": 11,
+        "utilPct": 80.0
+      }
+    ]
+  }
+]
