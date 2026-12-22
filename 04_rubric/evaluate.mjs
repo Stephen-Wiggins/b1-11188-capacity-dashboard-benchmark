@@ -256,6 +256,33 @@ async function run() {
     const csvBuf = fs.readFileSync(await csvDl.path());
     const hasBom = csvBuf[0] === 0xef && csvBuf[1] === 0xbb && csvBuf[2] === 0xbf;
     const csvLines = csvBuf.toString("utf-8").replace(/^\uFEFF/, "").trim().split("\n");
+    const csvHeader = csvLines[0];
+    const expectedCsvRows = rawRuns
+      .filter((r) => r.plant === "Suzhou-Fab1" && r.lineType === "CNC")
+      .sort((a, b) => {
+        const ba = a.utilizationPct > 85 ? 1 : 0;
+        const bb = b.utilizationPct > 85 ? 1 : 0;
+        if (ba !== bb) return bb - ba;
+        return b.utilizationPct - a.utilizationPct;
+      });
+    const actualDataLines = csvLines.slice(1);
+    const csvRowsExact =
+      csvHeader === "shift_id,plant,line_type,planned_hours,utilization_pct,oee_pct,is_bottleneck,week_bucket,balance_status" &&
+      actualDataLines.length === expectedCsvRows.length &&
+      expectedCsvRows.every((r, idx) => {
+        const expectedLine = [
+          r.id,
+          r.plant,
+          r.lineType,
+          r.plannedHours,
+          r.utilizationPct.toFixed(1),
+          r.oeePct.toFixed(1),
+          r.utilizationPct > 85 ? "BOTTLENECK" : "HEALTHY",
+          r.weekBucket,
+          r.balanceStatus,
+        ].join(",");
+        return actualDataLines[idx].trim() === expectedLine;
+      });
     const csvMsg = await page.getByTestId("csv-status").textContent();
 
     await page.getByTestId("clear-cross-filter").click();
@@ -266,8 +293,8 @@ async function run() {
     record("F-05", cCncOnly === "40" && cBoth === "8", `CNC=${cCncOnly}, Both=${cBoth}`);
     record("Q-05", cCncOnly === "40" && cSuzhou === "24", `CNC=${cCncOnly}, Suzhou=${cSuzhou}`);
     record("Q-06", cBoth === "8", `Suzhou+CNC=${cBoth}`);
-    record("F-14", hasBom && csvLines.length - 1 === 8 && Boolean(csvMsg && csvMsg.includes("8 条")), `bom=${hasBom}, rows=${csvLines.length - 1}`);
-    record("Q-07", hasBom && csvLines.length - 1 === 8, `bom=${hasBom}, rows=${csvLines.length - 1}`);
+    record("F-14", hasBom && csvRowsExact && Boolean(csvMsg && csvMsg.includes("8 条")), `bom=${hasBom}, rows=${actualDataLines.length}, exactMatch=${csvRowsExact}`);
+    record("Q-07", hasBom && csvRowsExact, `bom=${hasBom}, rows=${actualDataLines.length}, exactMatch=${csvRowsExact}`);
     record("F-06", clearedTotal === "120", `cleared=${clearedTotal}`);
 
     await page.getByTestId("step-tick-btn").click();
